@@ -16,3 +16,11 @@ Last verified: **December 8, 2026**.
 
 ## License
 CC0-1.0 (Public Domain — free to cite, analyze, or mirror with attribution to [Points & Stays](https://pointsandstays.com/)).
+
+## Keyless Live JSON & CSV API (CORS `*`)
+
+All four tables are also mirrored as static, zero-auth JSON & CSV endpoints with `Access-Control-Allow-Origin: *`:
+
+- **Dataset Documentation & Downloads:** https://pointsandstays.com/data/
+- **JSON Manifest:** `https://pointsandstays.com/data/index.json`
+- **Interactive True-Cost Calculator:** https://pointsandstays.com/calculator/
