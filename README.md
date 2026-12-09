@@ -24,3 +24,8 @@ All four tables are also mirrored as static, zero-auth JSON & CSV endpoints with
 - **Dataset Documentation & Downloads:** https://pointsandstays.com/data/
 - **JSON Manifest:** `https://pointsandstays.com/data/index.json`
 - **Interactive True-Cost Calculator:** https://pointsandstays.com/calculator/
+
+## Permanent Archival DOI (Zenodo, CC BY 4.0)
+
+- **Zenodo Record:** https://zenodo.org/records/25025260
+- **DOI:** `https://doi.org/10.5281/zenodo.25025260`
