@@ -1,0 +1,104 @@
+{
+  "dataset": "live-travel-alerts",
+  "title": "Live Mexico & Caribbean Resort Fees, Tourist Taxes, Sargassum Conditions & Holiday Flight-Disruption Rules (Dec 2026 - Q1 2027)",
+  "license": "CC BY 4.0",
+  "updated_iso": "2026-12-10",
+  "updated_human": "Dec 10, 2026",
+  "source_page": "https://pointsandstays.com/live/mexico-caribbean-resort-fees-travel-alerts/",
+  "tourist_taxes_and_entry": [
+    {
+      "destination": "Cancun / Playa Mujeres / Riviera Maya (Mexico)",
+      "fee_or_rule": "VISITAX (~285-293 MXN / ~$15-$18 USD per traveler aged 4+) + municipal environmental sanitation tax (~80-82 MXN / ~$4-$5 per room/night at check-in)",
+      "arrival_transfer_rule": "No legal terminal rideshare pickup zone at CUN Airport; walk past indoor timeshare corridor to pre-booked licensed private transfers ($80-$140 RT)",
+      "status": "active",
+      "verified_date": "2026-12-10",
+      "valid_through": "2027-03-31",
+      "official_source_url": "https://www.visitax.gob.mx"
+    },
+    {
+      "destination": "Los Cabos / SJD (Baja California Sur, Mexico)",
+      "fee_or_rule": "Mandatory 'Embrace It' tourist tax: 488 MXN (~$25-$28 USD) one-time per international visitor aged 13+ staying >24 hours (children <=12 exempt)",
+      "arrival_transfer_rule": "Pre-book SJD private transfer ($120-$180 RT) past customs shark tank; most Pacific & Corridor beaches are unswimmable (book Medano Beach for safe ocean swimming)",
+      "status": "changed_recently",
+      "verified_date": "2026-12-10",
+      "valid_through": "2027-03-31",
+      "official_source_url": "https://embraceit.bcs.gob.mx"
+    },
+    {
+      "destination": "Punta Cana / Cap Cana (Dominican Republic)",
+      "fee_or_rule": "Official Dominican Republic E-Ticket is $0 FREE (arrival + departure QR codes within 72h; ignore $39-$79 paid reseller sites); $10 Tourist Card bundled in commercial airfare",
+      "arrival_transfer_rule": "Pre-book licensed PUJ private transfer ($60-$130 RT depending on Cap Cana vs Bavaro vs Uvero Alto) instead of ad-hoc terminal cabs",
+      "status": "active",
+      "verified_date": "2026-12-10",
+      "valid_through": "2027-03-31",
+      "official_source_url": "https://eticket.migracion.gob.do"
+    },
+    {
+      "destination": "Montego Bay / Negril (Jamaica - MBJ)",
+      "fee_or_rule": "Tourist tax bundled in airfare; official Club Mobay VIP fast-track & lounge pricing is $50 adult / $25 child Arrival, $35 adult / $23 child Departure, or $85 adult / $48 child Bundle (infants <2 free)",
+      "arrival_transfer_rule": "Allow 60-90 min private transfer from MBJ to Negril (15-25 min to Montego Bay); book Club Mobay online ahead of peak winter arrival banks",
+      "status": "active",
+      "verified_date": "2026-12-10",
+      "valid_through": "2027-03-31",
+      "official_source_url": "https://www.vipattractions.com"
+    }
+  ],
+  "sargassum_and_beach_conditions": [
+    {
+      "region": "Northern Cancun & Playa Mujeres (Sheltered by Isla Mujeres)",
+      "current_condition": "Low winter sargassum baseline (Dec-Feb seasonal reprieve); sheltered coastline retains clearest turquoise water",
+      "guidance": "Top winter pick for calm swimming; verify daily resort webcams if wind shifts onshore",
+      "status": "active",
+      "verified_date": "2026-12-10",
+      "valid_through": "2027-02-28",
+      "official_source_url": "https://optics.marine.usf.edu/projects/saws.html"
+    },
+    {
+      "region": "Central & Southern Riviera Maya (Playa del Carmen / Tulum)",
+      "current_condition": "Sharply lower winter volume vs summer 2026 peak, though open east-facing shores catch occasional wind-driven drift",
+      "guidance": "Watch status for early Q1 2027 Atlantic drift; offshore barriers & daily cleanup active",
+      "status": "watch",
+      "verified_date": "2026-12-10",
+      "valid_through": "2027-02-28",
+      "official_source_url": "https://optics.marine.usf.edu/projects/saws.html"
+    },
+    {
+      "region": "Punta Cana / Bavaro / Cap Cana (Dominican Republic)",
+      "current_condition": "Peak Nov-Mar low-risk window with sharply reduced Atlantic mats and clean primary resort beaches",
+      "guidance": "Minor scattered strands possible on strong easterly wind days; resort crews clear daily",
+      "status": "active",
+      "verified_date": "2026-12-10",
+      "valid_through": "2027-03-31",
+      "official_source_url": "https://optics.marine.usf.edu/projects/saws.html"
+    },
+    {
+      "region": "Los Cabos (Pacific & Sea of Cortez)",
+      "current_condition": "Zero Atlantic sargassum year-round; winter ocean-safety watch is surf/undertow flags rather than seaweed",
+      "guidance": "Book Medano Beach or protected bays (Santa Maria / Chileno) if ocean swimming is required",
+      "status": "active",
+      "verified_date": "2026-12-10",
+      "valid_through": "2027-03-31",
+      "official_source_url": "https://embraceit.bcs.gob.mx"
+    }
+  ],
+  "holiday_flight_disruption_rules": [
+    {
+      "jurisdiction": "US DOT Automatic Cash Refund Rule",
+      "trigger": "Canceled flight or significant delay (>= 3 hours domestic, >= 6 hours international) when passenger declines rebooking or travel voucher",
+      "entitlement": "Automatic prompt cash refund to original payment method (7 business days credit card / 20 calendar days other); also refunds delayed checked bag fees (>12h domestic, >15-30h intl) and unprovided paid seats/Wi-Fi",
+      "status": "active",
+      "verified_date": "2026-12-10",
+      "valid_through": "2027-01-15",
+      "official_source_url": "https://www.transportation.gov/individuals/aviation-consumer-protection/refunds"
+    },
+    {
+      "jurisdiction": "EU261 / UK261 Winter Flight Compensation",
+      "trigger": "Arrival delay >= 3 hours or short-notice cancellation within carrier control on flights departing EU/UK airports (any airline) or arriving EU/UK on EU/UK carriers",
+      "entitlement": "EUR 250 (<1,500 km), EUR 400 (1,500-3,500 km), or EUR 600 (>3,500 km) cash compensation plus duty-of-care meals/hotel; extraordinary severe weather exempts cash comp but NOT hotel/meal care",
+      "status": "watch",
+      "verified_date": "2026-12-10",
+      "valid_through": "2027-01-15",
+      "official_source_url": "https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_en.htm"
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "dataset": "live-dec-2026-offers",
+  "title": "Live December 2026 Points Transfer Bonuses, Expiring Credits & Wave-Season Sweet Spots",
+  "license": "CC BY 4.0",
+  "updated_iso": "2026-12-10",
+  "updated_human": "Dec 10, 2026",
+  "valid_through": "2026-12-31",
+  "days_until_dec31": 21,
+  "source_page": "https://pointsandstays.com/live/dec-2026-bonuses-expiring-credits/",
+  "active_transfer_bonuses": [
+    {
+      "issuer": "American Express Membership Rewards",
+      "partner": "Marriott Bonvoy",
+      "bonus_pct": 35,
+      "ratio": "1:1.35",
+      "valid_through": "2026-12-10",
+      "urgency": "Ends in 24 hours",
+      "best_use": "Top off an 85k Brilliant Free Night Award up to 100k/night at Sanctuary Cap Cana or St. Regis Kanai"
+    },
+    {
+      "issuer": "Capital One Miles",
+      "partner": "Qatar Airways Privilege Club",
+      "bonus_pct": 15,
+      "ratio": "1:1.15",
+      "valid_through": "2026-12-14",
+      "urgency": "Ends Dec 14, 2026",
+      "best_use": "Qsuite business class & Avios transfer bridge to British Airways / Iberia"
+    },
+    {
+      "issuer": "American Express Membership Rewards",
+      "partner": "Avianca LifeMiles",
+      "bonus_pct": 10,
+      "ratio": "1:1.10",
+      "valid_through": "2026-12-16",
+      "urgency": "Ends Dec 16, 2026",
+      "best_use": "Star Alliance long-haul business class with zero fuel surcharges"
+    },
+    {
+      "issuer": "Chase Ultimate Rewards",
+      "partner": "Virgin Atlantic Flying Club",
+      "bonus_pct": 40,
+      "ratio": "1:1.40",
+      "valid_through": "2026-12-30",
+      "urgency": "Ends Dec 30, 2026",
+      "best_use": "ANA Tokyo business/first awards & SkyTeam partner sweet spots"
+    },
+    {
+      "issuer": "Capital One Miles",
+      "partner": "Copa Airlines ConnectMiles",
+      "bonus_pct": 30,
+      "ratio": "1:1.30",
+      "valid_through": "2026-12-31",
+      "urgency": "Ends Dec 31, 2026",
+      "best_use": "Caribbean & Latin America nonstop routes via Panama City (PTY)"
+    }
+  ],
+  "expiring_dec31_credits": [
+    {
+      "card": "Amex Platinum",
+      "credit_name": "H2 Fine Hotels + Resorts (FHR) / THC Credit",
+      "amount_usd": 300,
+      "valid_through": "2026-12-31",
+      "rule_change_2027": "Last 22 days for 1-night FHR stays; Jan 1, 2027 switches FHR to 2-night minimum",
+      "action_deadline": "Book prepaid 'Pay Now' by Dec 27, 2026 (charge date counts, not check-in date)"
+    },
+    {
+      "card": "Hilton Honors Aspire",
+      "credit_name": "H2 Hilton Resort Credit + Q4 Airline Flight Credit",
+      "amount_usd": 250,
+      "valid_through": "2026-12-31",
+      "rule_change_2027": "$200 Jul-Dec resort charge + $50 Oct-Dec direct airline purchase reset Jan 1",
+      "action_deadline": "Pay direct resort deposit/folio & airline ticket by Dec 27, 2026"
+    },
+    {
+      "card": "Marriott Bonvoy Brilliant",
+      "credit_name": "December Monthly Dining Credit",
+      "amount_usd": 25,
+      "valid_through": "2026-12-31",
+      "rule_change_2027": "Strictly $25/calendar month worldwide; zero rollover",
+      "action_deadline": "Charge standalone restaurant by Dec 27, 2026 (avoid hotel room folios)"
+    },
+    {
+      "card": "Amex Platinum & Delta Reserve",
+      "credit_name": "Annual Airline Fee Credit ($200) / Companion Check",
+      "amount_usd": 200,
+      "valid_through": "2026-12-31",
+      "rule_change_2027": "Unused airline incidental fee credit forfeits at midnight Dec 31",
+      "action_deadline": "Trigger qualifying seat/bag/lounge fee by Dec 27, 2026"
+    }
+  ],
+  "weekly_sweet_spots": [
+    {
+      "destination": "Cancun / Playa Mujeres (Q1 Wave 2027)",
+      "property_or_route": "Hilton Cancun Mar Caribe & Secrets Maroma Beach",
+      "cash_range_usd": "$580-$980/night",
+      "points_range": "35,000-45,000 Hyatt pts or 95,000 Hilton pts ($0 resort fee on 100% pts)",
+      "arrival_trap": "Pay VISITAX (~$15-$18) only at visitax.gob.mx; pre-book private CUN transfer ($80-$120 RT; no Uber terminal pickup zone)",
+      "cta_slot": "expedia_secrets_maroma",
+      "transfer_slot": "viator_cancun_transfers"
+    },
+    {
+      "destination": "Los Cabos (SJD — Zero Sargassum Winter 2027)",
+      "property_or_route": "Breathless Cabo San Lucas (Medano swimmable beach) & Hyatt Ziva Los Cabos",
+      "cash_range_usd": "$520-$890/night",
+      "points_range": "25,000-40,000 Hyatt pts (resort fee waived on 100% pts)",
+      "arrival_trap": "Pay 488 MXN (~$25-$28) Embrace It tax at embraceit.bcs.gob.mx (ages 13+); pre-book SJD transfer past shark tank",
+      "cta_slot": "stay22_los_cabos",
+      "transfer_slot": "gyg_cabos_transfers"
+    },
+    {
+      "destination": "Tokyo (Q1 2027 Cherry Blossom / Winter Window)",
+      "property_or_route": "Chase -> Virgin Atlantic 40% Bonus (Ends Dec 30) + Park Hyatt / Conrad Tokyo",
+      "cash_range_usd": "$650-$1,250/night + $1,100-$4,500 flights",
+      "points_range": "35,000-45,000 Hyatt pts or 95,000 Hilton pts + ANA award space via Virgin Atlantic",
+      "arrival_trap": "Compare cash rebooking & backup fares on Oojo before locking irreversible point transfers",
+      "cta_slot": "stay22_tokyo_hotels",
+      "transfer_slot": "cj_oojo_flights"
+    }
+  ]
+}
