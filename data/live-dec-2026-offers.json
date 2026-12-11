@@ -2,21 +2,12 @@
   "dataset": "live-dec-2026-offers",
   "title": "Live December 2026 Points Transfer Bonuses, Expiring Credits & Wave-Season Sweet Spots",
   "license": "CC BY 4.0",
-  "updated_iso": "2026-12-10",
-  "updated_human": "Dec 10, 2026",
+  "updated_iso": "2026-12-11",
+  "updated_human": "Dec 11, 2026",
   "valid_through": "2026-12-31",
-  "days_until_dec31": 21,
+  "days_until_dec31": 20,
   "source_page": "https://pointsandstays.com/live/dec-2026-bonuses-expiring-credits/",
   "active_transfer_bonuses": [
-    {
-      "issuer": "American Express Membership Rewards",
-      "partner": "Marriott Bonvoy",
-      "bonus_pct": 35,
-      "ratio": "1:1.35",
-      "valid_through": "2026-12-10",
-      "urgency": "Ends in 24 hours",
-      "best_use": "Top off an 85k Brilliant Free Night Award up to 100k/night at Sanctuary Cap Cana or St. Regis Kanai"
-    },
     {
       "issuer": "Capital One Miles",
       "partner": "Qatar Airways Privilege Club",

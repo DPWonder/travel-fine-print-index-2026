@@ -2,7 +2,7 @@
 
 Structured, primary-source CSV dataset tracking verified **2026 travel fees, mandatory resort taxes, airline baggage rules, hotel resort-fee waivers, and international roaming rates**, maintained by **[Points & Stays](https://pointsandstays.com/)** (`team@pointsandstays.com`).
 
-Last verified: **December 8, 2026**.
+Last verified: **December 11, 2026** (live JSON feeds refresh daily at 6:00 AM PT).
 
 ## Datasets Included
 1. `data/us-airline-baggage-fees-2026.csv` — 2026 checked bag fees (`$45` 1st / `$55` 2nd across Delta, United, American, Southwest, Alaska) and Basic Economy carry-on rules ([full audit](https://pointsandstays.com/airlines/us-airline-baggage-basic-economy-fees-2026/)).
@@ -29,3 +29,12 @@ All four tables are also mirrored as static, zero-auth JSON & CSV endpoints with
 
 - **Zenodo Record:** https://zenodo.org/records/25025260
 - **DOI:** `https://doi.org/10.5281/zenodo.25025260`
+
+## Official MCP Server (`com.pointsandstays/travel-fine-print`)
+
+Connect any MCP-compatible AI assistant (Claude, Cursor, VS Code, Windsurf) directly to our keyless Streamable HTTP server for live transfer bonuses, tourist taxes, and all-inclusive true-cost math:
+
+- **Official MCP Registry:** https://registry.modelcontextprotocol.io/v0.1/servers?search=pointsandstays
+- **Remote MCP Endpoint:** `https://pointsandstays-mcp.team-f86.workers.dev/mcp`
+- **Server Source Repo:** https://github.com/DPWonder/pointsandstays-mcp
+- **OpenAPI 3.1 Spec:** https://pointsandstays.com/openapi.json
