@@ -2,10 +2,10 @@
   "dataset": "live-dec-2026-offers",
   "title": "Live December 2026 Points Transfer Bonuses, Expiring Credits & Wave-Season Sweet Spots",
   "license": "CC BY 4.0",
-  "updated_iso": "2026-12-11",
-  "updated_human": "Dec 11, 2026",
+  "updated_iso": "2026-12-12",
+  "updated_human": "Dec 12, 2026",
   "valid_through": "2026-12-31",
-  "days_until_dec31": 20,
+  "days_until_dec31": 19,
   "source_page": "https://pointsandstays.com/live/dec-2026-bonuses-expiring-credits/",
   "active_transfer_bonuses": [
     {
