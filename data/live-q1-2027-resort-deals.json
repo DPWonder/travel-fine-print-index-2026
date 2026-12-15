@@ -1,0 +1,97 @@
+{
+  "dataset": "live-q1-2027-resort-deals",
+  "title": "Live Winter & Q1 2027 All-Inclusive Resort Rates, Peak Blackouts & Wave-Season Windows",
+  "license": "CC BY 4.0",
+  "updated_iso": "2026-12-15",
+  "updated_human": "Dec 15, 2026",
+  "valid_through": "2027-03-31",
+  "source_page": "https://pointsandstays.com/live/q1-2027-winter-all-inclusive-resort-deals-wave-season/",
+  "destinations": [
+    {
+      "destination": "Cancun & Playa Mujeres (CUN)",
+      "status": "active",
+      "verified_date": "2026-12-15",
+      "valid_through": "2027-03-31",
+      "jan_feb_rate_usd": "$520–$980 / night",
+      "mar_spring_break_usd": "$690–$1,280 / night",
+      "cheapest_window": "Jan 5 – Jan 28 & Feb 22 – Mar 5, 2027",
+      "hidden_tax_note": "VISITAX (~$15–$18 pp) + ~$4–$5/night sanitation fee; Playa Mujeres stays nearly seaweed-free in winter.",
+      "expedia_slot": "expedia_resorts",
+      "stay22_slot": "stay22_atelier_pm",
+      "transfer_slot": "viator_cancun_transfers"
+    },
+    {
+      "destination": "Los Cabos & Médano Beach (SJD)",
+      "status": "active",
+      "verified_date": "2026-12-15",
+      "valid_through": "2027-03-31",
+      "jan_feb_rate_usd": "$540–$1,150 / night",
+      "mar_spring_break_usd": "$720–$1,450 / night",
+      "cheapest_window": "Jan 6 – Jan 25, 2027 (peak whale watching, 0% sargassum)",
+      "hidden_tax_note": "Mandatory 488 MXN (~$25–$28) Embrace It tourist tax (ages 13+); book Médano Beach if you want swimmable ocean.",
+      "expedia_slot": "expedia_los_cabos",
+      "stay22_slot": "stay22_los_cabos",
+      "transfer_slot": "gyg_cabos_transfers"
+    },
+    {
+      "destination": "Punta Cana & Cap Cana (PUJ)",
+      "status": "active",
+      "verified_date": "2026-12-15",
+      "valid_through": "2027-03-31",
+      "jan_feb_rate_usd": "$440–$960 / night",
+      "mar_spring_break_usd": "$590–$1,180 / night",
+      "cheapest_window": "Jan 7 – Feb 4, 2027 (Cap Cana 15 min from PUJ)",
+      "hidden_tax_note": "Dominican Republic E-Ticket is $0 FREE (eticket.migracion.gob.do); avoid $49–$99 lookalike ad traps.",
+      "expedia_slot": "expedia_punta_cana",
+      "stay22_slot": "stay22_secrets_cap_cana",
+      "transfer_slot": "gyg_punta_cana_transfers"
+    },
+    {
+      "destination": "Montego Bay & Negril, Jamaica (MBJ)",
+      "status": "active",
+      "verified_date": "2026-12-15",
+      "valid_through": "2027-03-31",
+      "jan_feb_rate_usd": "$480–$920 / night",
+      "mar_spring_break_usd": "$610–$1,150 / night",
+      "cheapest_window": "Jan 6 – Jan 31, 2027",
+      "hidden_tax_note": "Club Mobay VIP arrival fast-track ($50 adult) sells out weeks ahead for Saturday winter landings at MBJ.",
+      "expedia_slot": "expedia_jamaica",
+      "stay22_slot": "stay22_jamaica",
+      "transfer_slot": "gyg_jamaica_transfers"
+    }
+  ],
+  "booking_windows": [
+    {
+      "window": "Dec 20 – Jan 4 (Festive / NYE Peak)",
+      "status": "watch",
+      "verified_date": "2026-12-15",
+      "valid_through": "2027-01-05",
+      "price_surge": "+65% to +140% vs Jan mid-month",
+      "action": "Pay cash via OTA promos or burn capped World of Hyatt points (40k–58k/nt) ONLY if standard award rooms remain open."
+    },
+    {
+      "window": "Jan 5 – Feb 10 (Winter Value Sweet Spot)",
+      "status": "active",
+      "verified_date": "2026-12-15",
+      "valid_through": "2027-02-10",
+      "price_surge": "Lowest winter cash rates (-25% to -40% vs Christmas)",
+      "action": "Best cash-value window of Q1 2027; dry weather, low sargassum, and free cancellation rates widely available."
+    },
+    {
+      "window": "Feb 12 – Feb 17 (Presidents Day Spike)",
+      "status": "watch",
+      "verified_date": "2026-12-15",
+      "valid_through": "2027-02-18",
+      "price_surge": "+35% to +60% with 4-night minimums at top adults-only resorts",
+      "action": "Lock refundable rates now before January Wave-Season sellouts push suites over $1,100/night."
+    },
+    {
+      "window": "Mar 6 – Mar 29 (Spring Break Peak)",
+      "status": "active",
+      "verified_date": "2026-12-15",
+      "valid_through": "2027-03-31",
+      "price_surge": "+40% to +85% on family & Cancun Hotel Zone resorts",
+      "action": "Book Playa Mujeres or Cap Cana adults-only resorts to escape spring-break crowds and avoid dynamic points inflation."
+    }
+  ]
+}
