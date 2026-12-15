@@ -2,21 +2,12 @@
   "dataset": "live-dec-2026-offers",
   "title": "Live December 2026 Points Transfer Bonuses, Expiring Credits & Wave-Season Sweet Spots",
   "license": "CC BY 4.0",
-  "updated_iso": "2026-12-14",
-  "updated_human": "Dec 14, 2026",
+  "updated_iso": "2026-12-15",
+  "updated_human": "Dec 15, 2026",
   "valid_through": "2026-12-31",
-  "days_until_dec31": 17,
+  "days_until_dec31": 16,
   "source_page": "https://pointsandstays.com/live/dec-2026-bonuses-expiring-credits/",
   "active_transfer_bonuses": [
-    {
-      "issuer": "Capital One Miles",
-      "partner": "Qatar Airways Privilege Club",
-      "bonus_pct": 15,
-      "ratio": "1:1.15",
-      "valid_through": "2026-12-14",
-      "urgency": "Ends Dec 14, 2026",
-      "best_use": "Qsuite business class & Avios transfer bridge to British Airways / Iberia"
-    },
     {
       "issuer": "American Express Membership Rewards",
       "partner": "Avianca LifeMiles",
