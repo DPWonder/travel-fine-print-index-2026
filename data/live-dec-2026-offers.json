@@ -2,10 +2,10 @@
   "dataset": "live-dec-2026-offers",
   "title": "Live December 2026 Points Transfer Bonuses, Expiring Credits & Wave-Season Sweet Spots",
   "license": "CC BY 4.0",
-  "updated_iso": "2026-12-15",
-  "updated_human": "Dec 15, 2026",
+  "updated_iso": "2026-12-16",
+  "updated_human": "Dec 16, 2026",
   "valid_through": "2026-12-31",
-  "days_until_dec31": 16,
+  "days_until_dec31": 15,
   "source_page": "https://pointsandstays.com/live/dec-2026-bonuses-expiring-credits/",
   "active_transfer_bonuses": [
     {
@@ -42,7 +42,7 @@
       "credit_name": "H2 Fine Hotels + Resorts (FHR) / THC Credit",
       "amount_usd": 300,
       "valid_through": "2026-12-31",
-      "rule_change_2027": "Last 22 days for 1-night FHR stays; Jan 1, 2027 switches FHR to 2-night minimum",
+      "rule_change_2027": "Final days (charge by Dec 27) for 1-night FHR stays; Jan 1, 2027 switches FHR to 2-night minimum",
       "action_deadline": "Book prepaid 'Pay Now' by Dec 27, 2026 (charge date counts, not check-in date)"
     },
     {
