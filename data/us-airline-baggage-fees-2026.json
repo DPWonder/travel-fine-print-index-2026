@@ -1,0 +1,64 @@
+{
+  "dataset": "us-airline-baggage-fees-2026",
+  "title": "US Airline Baggage & Basic Economy Fees (2026)",
+  "license": "CC BY 4.0",
+  "checked_date": "2026-12-08",
+  "source_site": "https://pointsandstays.com",
+  "row_count": 5,
+  "columns": [
+    "airline",
+    "basic_economy_overhead_carryon",
+    "first_checked_bag_usd",
+    "second_checked_bag_usd",
+    "weight_limit_lbs",
+    "checked_date",
+    "source_url"
+  ],
+  "rows": [
+    {
+      "airline": "Delta Air Lines",
+      "basic_economy_overhead_carryon": "Yes",
+      "first_checked_bag_usd": "45",
+      "second_checked_bag_usd": "55",
+      "weight_limit_lbs": "50",
+      "checked_date": "2026-12-08",
+      "source_url": "https://pointsandstays.com/airlines/us-airline-baggage-basic-economy-fees-2026/"
+    },
+    {
+      "airline": "United Airlines",
+      "basic_economy_overhead_carryon": "No ($75 gate fee + bag fee)",
+      "first_checked_bag_usd": "45",
+      "second_checked_bag_usd": "55",
+      "weight_limit_lbs": "50",
+      "checked_date": "2026-12-08",
+      "source_url": "https://pointsandstays.com/airlines/us-airline-baggage-basic-economy-fees-2026/"
+    },
+    {
+      "airline": "American Airlines",
+      "basic_economy_overhead_carryon": "Yes",
+      "first_checked_bag_usd": "45",
+      "second_checked_bag_usd": "55",
+      "weight_limit_lbs": "50",
+      "checked_date": "2026-12-08",
+      "source_url": "https://pointsandstays.com/airlines/us-airline-baggage-basic-economy-fees-2026/"
+    },
+    {
+      "airline": "Southwest Airlines",
+      "basic_economy_overhead_carryon": "Yes",
+      "first_checked_bag_usd": "45",
+      "second_checked_bag_usd": "55",
+      "weight_limit_lbs": "50",
+      "checked_date": "2026-12-08",
+      "source_url": "https://pointsandstays.com/airlines/us-airline-baggage-basic-economy-fees-2026/"
+    },
+    {
+      "airline": "Alaska Airlines",
+      "basic_economy_overhead_carryon": "Yes",
+      "first_checked_bag_usd": "45",
+      "second_checked_bag_usd": "55",
+      "weight_limit_lbs": "50",
+      "checked_date": "2026-12-08",
+      "source_url": "https://pointsandstays.com/airlines/us-airline-baggage-basic-economy-fees-2026/"
+    }
+  ]
+}

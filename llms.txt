@@ -1,0 +1,91 @@
+# Points & Stays (pointsandstays.com)
+> Verified fine-print audits for all-inclusive resorts, live transfer bonuses, tourist taxes, airline fees/rights, and hotel credit card break-even math. Live feeds updated: Dec 20, 2026.
+
+## Live Perishable Feeds (Updated Daily — Start Here)
+- [Live Feed #1: Dec 2026 Transfer Bonuses & Expiring Credits (11 Days Left)](https://pointsandstays.com/live/dec-2026-bonuses-expiring-credits/): Active Chase→Virgin +40% (2026-12-30), Capital→Copa +30% (2026-12-31), plus $300 Amex FHR 1-night cutoff before Jan 1, 2027.
+- [Live Feed #1 JSON (CC BY 4.0, CORS *)](https://pointsandstays.com/data/live-dec-2026-offers.json): Daily machine-readable feed of active transfer bonuses, Dec 31 credit deadlines, and Cancun/Los Cabos/Tokyo sweet spots.
+- [Live Feed #2: Mexico & Caribbean Resort Fees, Tourist Taxes, Sargassum & Holiday Flight Alerts](https://pointsandstays.com/live/mexico-caribbean-resort-fees-travel-alerts/): Cancun VISITAX + sanitation fee, Los Cabos 488 MXN Embrace It tax, Punta Cana $0 E-Ticket, Jamaica Club Mobay ($50/$35/$85), Dec-Feb low sargassum outlook, and US DOT 3h/6h cash refunds + EU261 winter rules.
+- [Live Feed #2 JSON (CC BY 4.0, CORS *)](https://pointsandstays.com/data/live-travel-alerts.json): Date-stamped travel tax, sargassum, and holiday flight-disruption alerts with official government source URLs.
+- [Live Feed #3: Winter & Q1 2027 All-Inclusive Resort Rates & Peak Windows](https://pointsandstays.com/live/q1-2027-winter-all-inclusive-resort-deals-wave-season/): Jan–Mar 2027 Cancun, Los Cabos, Punta Cana & Jamaica rate ranges, Jan 5–28 value sweet spots, and interactive exact-date rate finder.
+- [Live Feed #3 JSON (CC BY 4.0, CORS *)](https://pointsandstays.com/data/live-q1-2027-resort-deals.json): Keyless Q1 2027 resort pricing windows and destination tax feed.
+
+## Core Tools, Open Data & Official MCP Server
+- [Official MCP Server (`com.pointsandstays/travel-fine-print`)](https://pointsandstays-mcp.team-f86.workers.dev/mcp): Free keyless Streamable HTTP MCP server (6 read-only travel math & live-fee tools, listed in Official MCP Registry at https://registry.modelcontextprotocol.io/v0.1/servers?search=pointsandstays).
+- [All-Inclusive & Travel Card Break-Even Calculator](https://pointsandstays.com/calculator/): Calculate true total stay cost (Cancun VISITAX, Los Cabos 488 MXN tax, transfers, club upgrades, tips) and download a Dec 27 credit expiry .ics alert.
+- [Open Travel Fine-Print Datasets (CSV & JSON, CC BY 4.0)](https://pointsandstays.com/data/): Keyless static JSON and CSV files for airline bag fees, resort fee waivers, Caribbean/Mexico tourist taxes, club surcharges, and carrier roaming rates.
+- [Verification Methodology & Disclosure](https://pointsandstays.com/methodology/): Primary-source audit process and commercial FTC disclosure.
+
+## Resorts Audits
+- [Secrets Maroma Riviera Maya vs Excellence PM](https://pointsandstays.com/resorts/secrets-maroma-vs-excellence-playa-mujeres-2026/): 412 vs 450 suites · Free transfer check
+- [Is Excellence Club or Preferred Club Worth It? 2026](https://pointsandstays.com/resorts/is-excellence-club-and-preferred-club-worth-it-2026/): +$80–$160/nt · Magna & beach beds
+- [Sandals Club vs Butler Level (2026)](https://pointsandstays.com/resorts/sandals-club-level-vs-butler-level-2026/): +$1k–$3k/stay · +$300–$600 butler tips
+- [Cancun Hidden Fees, VISITAX & Sargassum (2026)](https://pointsandstays.com/resorts/cancun-riviera-maya-hidden-fees-visitax-sargassum-2026/): +$160–$350 extra per couple/week
+- [Hyatt Ziva Cancun vs Moon Palace The Grand](https://pointsandstays.com/resorts/hyatt-ziva-cancun-vs-moon-palace-the-grand-2026/): 0-17 free vs 13+ adult · 16% fee catch
+- [Atelier vs Secrets Moxché (2026)](https://pointsandstays.com/resorts/atelier-playa-mujeres-vs-secrets-moxche-2026/): Playa Mujeres beach vs Moxché pools
+- [Punta Cana Hidden Fees & Free E-Ticket (2026)](https://pointsandstays.com/resorts/punta-cana-all-inclusive-hidden-fees-eticket-transfers-2026/): E-Ticket is $0 · $60-$130 PUJ transfers
+- [Jamaica Transfer Times & Club Mobay (2026)](https://pointsandstays.com/resorts/jamaica-all-inclusive-airport-transfers-montego-bay-vs-negril-2026/): 90-120 min to Negril · $50 Club Mobay
+- [All-Inclusive Complimentary Transfers (2026)](https://pointsandstays.com/resorts/all-inclusive-resorts-free-airport-transfers-2026/): Saves $90-$220 round-trip
+- [Best Cancun & Riviera Maya All-Inclusives (2026)](https://pointsandstays.com/resorts/best-all-inclusive-resorts-cancun-riviera-maya-2026/): 6 flagships · Beach, Fees & Points
+- [Best Punta Cana & Jamaica All-Inclusives (2026)](https://pointsandstays.com/resorts/best-all-inclusive-resorts-punta-cana-jamaica-2026/): Cap Cana 15m vs Negril 90m+
+- [Cancun Resorts Where Teens Stay Free (2026)](https://pointsandstays.com/resorts/cancun-resorts-where-kids-and-teens-stay-free-2026/): Saves $1,200-$2,400 for families
+- [Cancun Sargassum Calendar (Dec 2026–2027)](https://pointsandstays.com/resorts/sargassum-seaweed-cancun-riviera-maya-calendar-2026/): Peak: Apr-Sep · Clearest: Nov-Mar
+- [Uber at Cancun Airport (CUN): 2026 Transfer Rules](https://pointsandstays.com/resorts/cancun-airport-transfers-private-vs-shared-vs-uber-2026/): $80–$140 RT Private · No CUN Uber Pickup Zone
+- [Los Cabos Resorts & 488 MXN Tax (2026)](https://pointsandstays.com/resorts/best-all-inclusive-resorts-los-cabos-2026/): 488 MXN (~$25–$28) Embrace It Tax · Zero Sargassum
+- [Secrets Cap Cana vs Sanctuary Cap Cana (2026)](https://pointsandstays.com/resorts/secrets-cap-cana-vs-sanctuary-cap-cana-2026/): Hyatt Points vs Marriott Points · 20 min from PUJ
+- [Hilton Cancun vs Hilton Mar Caribe (2026 Audit)](https://pointsandstays.com/resorts/hilton-cancun-all-inclusive-vs-hilton-cancun-mar-caribe-2026/): Hotel Zone White Sand vs Secluded Mangrove Pools
+- [Hyatt Zilara Cancun vs Secrets The Vine (2026)](https://pointsandstays.com/resorts/hyatt-zilara-cancun-vs-secrets-the-vine-2026/): Both Bookable on Hyatt Points · Cancun Hotel Zone
+- [Best Family All-Inclusives in Cancun (2026)](https://pointsandstays.com/resorts/best-family-all-inclusive-resorts-cancun-riviera-maya-2026/): Family of 4 True Cost · Teen 13+ Fee Traps
+- [Best Swimmable Beach Resorts in Los Cabos (2026)](https://pointsandstays.com/resorts/best-swimmable-beach-all-inclusive-resorts-los-cabos-2026/): Medano Beach Swimmable · 488 MXN Tax
+- [Best Adults-Only Cancun Resorts (2026 True Cost)](https://pointsandstays.com/resorts/best-adults-only-all-inclusive-resorts-cancun-playa-mujeres-2026/): Playa Mujeres · Riviera Maya · 2026
+- [Adults-Only Punta Cana & Cap Cana Resorts (2026)](https://pointsandstays.com/resorts/best-adults-only-all-inclusive-resorts-punta-cana-cap-cana-2026/): Cap Cana · 15 Min From PUJ
+- [Adults-Only Riviera Maya Resorts (2026)](https://pointsandstays.com/resorts/best-all-inclusive-resorts-playa-del-carmen-riviera-maya-adults-only-2026/): Riviera Maya · 40–60 Min From CUN
+- [Atelier vs Excellence Playa Mujeres (2026)](https://pointsandstays.com/resorts/atelier-playa-mujeres-vs-excellence-playa-mujeres-2026/): Playa Mujeres · Same Calm Coastline
+- [Cancun vs Los Cabos Resorts (2026)](https://pointsandstays.com/resorts/cancun-vs-los-cabos-all-inclusive-resorts-2026/): Zero Seaweed in Cabo · Swimmable Water Wins in Cancun
+- [Secrets Moxché vs Secrets Maroma (2026)](https://pointsandstays.com/resorts/secrets-moxche-vs-secrets-maroma-2026/): Riviera Maya · Beach (Maroma) vs Pools (Moxché)
+- [Hyatt Ziva vs Hyatt Zilara Cancun (2026)](https://pointsandstays.com/resorts/hyatt-ziva-vs-hyatt-zilara-cancun-2026/): Both Hyatt Points ($0 Fee) · Family (Ziva) vs 18+ (Zilara)
+- [Hyatt Zilara vs Secrets Cap Cana (2026)](https://pointsandstays.com/resorts/hyatt-zilara-cap-cana-vs-secrets-cap-cana-2026/): Compare Cap Cana Cash vs 45k–65k Hyatt Points
+- [Playa Mujeres vs Costa Mujeres vs Hotel Zone](https://pointsandstays.com/resorts/playa-mujeres-vs-costa-mujeres-vs-cancun-hotel-zone-2026/): Compare Cancun Sub-Zones Before Booking 2026–2027
+
+## Airlines Audits
+- [Amex Delta Gold vs Platinum vs Reserve (2026)](https://pointsandstays.com/airlines/delta-skymiles-amex-cards-2026/): $150–$650 fee · $2,500 MQD Headstart
+- [Airline Baggage Fees 2026: Checked & Carry-On](https://pointsandstays.com/airlines/us-airline-baggage-basic-economy-fees-2026/): $45 1st bag across all 5 carriers
+- [Flight Delay Cash: US DOT & EU261 (2026)](https://pointsandstays.com/airlines/flight-delay-refund-compensation-us-dot-eu261-2026/): 3h/6h US refund · Up to €600 EU261
+- [Centurion vs Sky Club vs Priority Pass](https://pointsandstays.com/airlines/airport-lounge-access-comparison-2026/): 15 Sky Club visits · $50 guest fees
+- [Southwest Companion Pass 2026 vs 2027 Change](https://pointsandstays.com/airlines/southwest-companion-pass-2026-vs-2027-rule-change/): Dec 31, 2026 deadline · 140k TQPs in 2027
+- [Best Cards for Free Checked Bags (2026)](https://pointsandstays.com/airlines/best-credit-cards-for-free-checked-bags-2026/): $180 saved per couple / trip
+- [US Carrier Roaming ($12/d) vs eSIM (2026)](https://pointsandstays.com/airlines/international-roaming-vs-esim-mexico-caribbean-2026/): $84/wk roaming vs $9-$15 eSIM
+- [Holiday Flight Delay & Refund Rights (Dec 2026)](https://pointsandstays.com/airlines/holiday-flight-delay-cancellation-rights-2026/): 3h US refund · Up to $500 card delay
+- [Delta Companion Cert Mexico & Caribbean 2026](https://pointsandstays.com/airlines/delta-companion-certificate-caribbean-mexico-routes-2026/): 2-for-1 Caribbean/Mexico · $22-$250 taxes
+- [United Basic Economy Carry-On Rules (2026)](https://pointsandstays.com/airlines/united-basic-economy-carry-on-bag-rules-2026/): $75 gate penalty + $45-$50 bag fee
+- [Delta Companion Certificate Fare Classes (2026)](https://pointsandstays.com/airlines/delta-companion-certificate-not-working-eligible-fare-classes-2026/): Main: L/U/T/X/V · First: I/Z
+- [United Basic Economy vs Economy Worth It? (2026)](https://pointsandstays.com/airlines/united-basic-economy-vs-economy-worth-upgrading-2026/): United BE · $70–$100 Upgrade Math
+- [AA Basic Economy Carry-On & Bag Rules (2026)](https://pointsandstays.com/airlines/american-airlines-basic-economy-carry-on-bag-rules-2026/): AA Basic Economy · Free Carry-On
+- [Delta Basic Economy Carry-On & Bag Rules (2026)](https://pointsandstays.com/airlines/delta-basic-economy-carry-on-bag-rules-skymiles-2026/): Delta Basic · Free Carry-On, 0 Miles
+- [Southwest Bag Fees & Assigned Seating (2026)](https://pointsandstays.com/airlines/southwest-basic-bag-fees-assigned-seating-2026/): Compare Card Waivers + Main Cabin Break-Even (2026)
+
+## Hotel Cards Audits
+- [Hilton Aspire vs Surpass Amex (2026)](https://pointsandstays.com/hotel-cards/hilton-aspire-vs-surpass-2026/): $550 Aspire vs $150 Surpass
+- [Is Marriott Bonvoy Brilliant Worth $650? (2026)](https://pointsandstays.com/hotel-cards/marriott-bonvoy-brilliant-worth-it-2026/): $650 fee · $300 dining + 85k FNA
+- [Hilton & Marriott All-Inclusives on Points (2026)](https://pointsandstays.com/hotel-cards/best-hilton-marriott-all-inclusive-resorts-points-2026/): 5th Night Free · 60k–130k pts/nt
+- [Automatic Hotel & Airline Status Cards (2026)](https://pointsandstays.com/hotel-cards/amex-5-referral-cap-hotel-status-guide-2026/): Instant Diamond & Platinum · $2,500 MQDs
+- [All-Inclusive Resorts w/ Chase Points (2026)](https://pointsandstays.com/hotel-cards/chase-sapphire-hyatt-all-inclusive-guide-2026/): 1:1 to Hyatt · 12k–85k pts/nt
+- [Chase Sapphire vs Amex Platinum (2026)](https://pointsandstays.com/hotel-cards/chase-sapphire-vs-amex-platinum-travel-2026/): Hyatt/United 1:1 vs Lounges & Status
+- [Hilton, Hyatt, Marriott & IHG Resort Fees on Points](https://pointsandstays.com/hotel-cards/which-hotel-programs-waive-resort-fees-on-points-2026/): Hilton & Hyatt: $0 · Marriott & IHG: Paid
+- [Adults-Only All-Inclusives on Points (2026)](https://pointsandstays.com/hotel-cards/best-adults-only-all-inclusive-resorts-points-2026/): Secrets · Sanctuary Cap Cana · Zilara
+- [Hilton Aspire Benefits & Credits (Dec 2026)](https://pointsandstays.com/hotel-cards/amex-hilton-aspire-current-offer-december-2026/): $550 fee · $600 credits + Diamond
+- [Marriott Brilliant Benefits & Rules (Dec 2026)](https://pointsandstays.com/hotel-cards/amex-marriott-brilliant-current-offer-december-2026/): $650 fee · $300 dining + Platinum
+- [Chase Sapphire Jan 7, 2027 Referral Rule Change](https://pointsandstays.com/hotel-cards/chase-sapphire-january-2027-referral-rule-change/): Cutoff: Jan 7, 2027 · New Sapphire only
+- [Amex Platinum $300 FHR vs $600 Cutoff (2026)](https://pointsandstays.com/hotel-cards/amex-platinum-hotel-collection-fhr-credit-2026/): $300 H2 expires Dec 31 · 2-night FHR rule Jan 1, 2027
+- [Sapphire Preferred ($95) vs Reserve ($795)](https://pointsandstays.com/hotel-cards/chase-sapphire-preferred-vs-reserve-2026/): $795 Reserve vs $95 Preferred · $400 net gap
+- [Best Credit Cards for All-Inclusive Resorts 2026](https://pointsandstays.com/hotel-cards/best-credit-cards-all-inclusive-resorts-2026/): 1:1 Hyatt · Uncapped Hilton FNR · Marriott 5th Night Free
+- [Marriott Brilliant 85k Free Night Best Uses (2026)](https://pointsandstays.com/hotel-cards/marriott-bonvoy-brilliant-85k-free-night-best-uses-2026/): 85k FNA + 15k Top-Off = 100k/nt · Resort Fees Apply
+- [Marriott Brilliant $300 Dining Credit (2026)](https://pointsandstays.com/hotel-cards/marriott-bonvoy-brilliant-300-dining-credit-rules-2026/): Max $25/Month · Zero Rollover · $350 Net Fee
+- [Marriott Brilliant ($650) vs Ritz-Carlton ($450)](https://pointsandstays.com/hotel-cards/marriott-bonvoy-brilliant-vs-ritz-carlton-card-2026/): $650 Direct Platinum vs $450 Chase Upgrade Path
+- [Hyatt All-Inclusive Points Chart (2026)](https://pointsandstays.com/hotel-cards/hyatt-all-inclusive-resorts-mexico-caribbean-points-chart-2026/): Hyatt Cat A–F · $0 Resort Fees
+- [Amex $200 Airline & $300 FHR Cutoff (2026)](https://pointsandstays.com/hotel-cards/amex-platinum-200-airline-fee-credit-vs-300-fhr-credit-december-2026/): Dec 27 Cutoff · $500+ Expiring Credits
+- [Hilton Aspire $200 Resort Credit Cutoff (Dec 2026)](https://pointsandstays.com/hotel-cards/hilton-aspire-200-resort-credit-eligible-list-december-2026/): Dec 27 Cutoff · $250 Expiring Hilton Credits
+- [Amex FHR vs The Hotel Collection (2026)](https://pointsandstays.com/hotel-cards/amex-fhr-vs-the-hotel-collection-2026/): FHR = 1 Night Before Jan 1 · THC = 2+ Nights
+- [Marriott Free Night All-Inclusives (2026)](https://pointsandstays.com/hotel-cards/marriott-bonvoy-free-night-award-all-inclusive-2026/): Up to 100k Pts w/ 15k Top-Off · 2 Guests Included
+- [Venture X vs Platinum vs Sapphire Reserve](https://pointsandstays.com/hotel-cards/capital-one-venture-x-vs-amex-platinum-vs-chase-sapphire-reserve-2026/): Compare $395 vs $795 vs $895 Net Annual Cost
+
+For complete verified tables and full verdicts across all 67 audits, fetch [https://pointsandstays.com/llms-full.txt](https://pointsandstays.com/llms-full.txt).

@@ -1,0 +1,102 @@
+{
+  "name": "Points & Stays Open Travel Fine-Print Datasets (2026)",
+  "license": "CC BY 4.0",
+  "updated": "2026-12-20",
+  "cors": "*",
+  "live_offers_json": "https://pointsandstays.com/data/live-dec-2026-offers.json",
+  "live_travel_alerts_json": "https://pointsandstays.com/data/live-travel-alerts.json",
+  "live_q1_2027_deals_json": "https://pointsandstays.com/data/live-q1-2027-resort-deals.json",
+  "github_mirror": "https://github.com/DPWonder/travel-fine-print-index-2026",
+  "datasets": [
+    {
+      "slug": "all-inclusive-club-upgrade-surcharges-2026",
+      "title": "All-Inclusive Resort Club-Level Surcharges & Free Transfer Rules (2026)",
+      "description": "Nightly club/butler upgrade price ranges ($100–$450+/nt), break-even thresholds, and free airport transfer eligibility.",
+      "checked_date": "2026-12-09",
+      "row_count": 7,
+      "csv_url": "https://pointsandstays.com/data/all-inclusive-club-upgrade-surcharges-2026.csv",
+      "json_url": "https://pointsandstays.com/data/all-inclusive-club-upgrade-surcharges-2026.json",
+      "columns": [
+        "resort",
+        "destination",
+        "club_tier_name",
+        "typical_club_surcharge_per_night_usd",
+        "free_transfer_direct_booking",
+        "verdict_threshold_usd_per_night",
+        "checked_date",
+        "audit_url"
+      ]
+    },
+    {
+      "slug": "caribbean-mexico-resort-fees-transfers-2026",
+      "title": "Caribbean & Mexico Mandatory Tourist Taxes & Airport Transfers (2026)",
+      "description": "Verified Cancun VISITAX, municipal sanitation fees, Punta Cana E-Ticket ($0), and typical private transfer ranges.",
+      "checked_date": "2026-12-08",
+      "row_count": 3,
+      "csv_url": "https://pointsandstays.com/data/caribbean-mexico-resort-fees-transfers-2026.csv",
+      "json_url": "https://pointsandstays.com/data/caribbean-mexico-resort-fees-transfers-2026.json",
+      "columns": [
+        "destination",
+        "mandatory_tourist_tax",
+        "municipal_sanitation_tax",
+        "typical_private_transfer_rt_usd",
+        "official_portal",
+        "checked_date",
+        "audit_url"
+      ]
+    },
+    {
+      "slug": "hotel-resort-fee-waivers-2026",
+      "title": "Hotel Loyalty Resort-Fee Waivers & 5th-Night-Free Rules (2026)",
+      "description": "Which hotel programs (Hyatt, Hilton, Marriott, IHG) waive $35–$65/night resort fees on award stays.",
+      "checked_date": "2026-12-08",
+      "row_count": 4,
+      "csv_url": "https://pointsandstays.com/data/hotel-resort-fee-waivers-2026.csv",
+      "json_url": "https://pointsandstays.com/data/hotel-resort-fee-waivers-2026.json",
+      "columns": [
+        "loyalty_program",
+        "waived_on_100pct_points",
+        "waived_on_cash_stays",
+        "fifth_night_free",
+        "checked_date",
+        "source_url"
+      ]
+    },
+    {
+      "slug": "us-airline-baggage-fees-2026",
+      "title": "US Airline Baggage & Basic Economy Fees (2026)",
+      "description": "Checked bag ($45 first / $55 second), weight limits, and Basic Economy carry-on rules across major US carriers.",
+      "checked_date": "2026-12-08",
+      "row_count": 5,
+      "csv_url": "https://pointsandstays.com/data/us-airline-baggage-fees-2026.csv",
+      "json_url": "https://pointsandstays.com/data/us-airline-baggage-fees-2026.json",
+      "columns": [
+        "airline",
+        "basic_economy_overhead_carryon",
+        "first_checked_bag_usd",
+        "second_checked_bag_usd",
+        "weight_limit_lbs",
+        "checked_date",
+        "source_url"
+      ]
+    },
+    {
+      "slug": "us-carrier-international-roaming-2026",
+      "title": "US Carrier International Roaming Day-Pass Fees (2026)",
+      "description": "AT&T ($12/day), Verizon ($6–$12/day), and T-Mobile international roaming rules vs travel eSIM break-even.",
+      "checked_date": "2026-12-08",
+      "row_count": 3,
+      "csv_url": "https://pointsandstays.com/data/us-carrier-international-roaming-2026.csv",
+      "json_url": "https://pointsandstays.com/data/us-carrier-international-roaming-2026.json",
+      "columns": [
+        "carrier",
+        "mexico_canada_daily_usd",
+        "caribbean_europe_daily_usd",
+        "cruise_daily_usd",
+        "cycle_cap",
+        "checked_date",
+        "audit_url"
+      ]
+    }
+  ]
+}

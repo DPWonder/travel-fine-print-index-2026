@@ -1,0 +1,46 @@
+{
+  "dataset": "us-carrier-international-roaming-2026",
+  "title": "US Carrier International Roaming Day-Pass Fees (2026)",
+  "license": "CC BY 4.0",
+  "checked_date": "2026-12-08",
+  "source_site": "https://pointsandstays.com",
+  "row_count": 3,
+  "columns": [
+    "carrier",
+    "mexico_canada_daily_usd",
+    "caribbean_europe_daily_usd",
+    "cruise_daily_usd",
+    "cycle_cap",
+    "checked_date",
+    "audit_url"
+  ],
+  "rows": [
+    {
+      "carrier": "AT&T International Day Pass",
+      "mexico_canada_daily_usd": "0 (modern unlimited)",
+      "caribbean_europe_daily_usd": "12 (+6 extra line)",
+      "cruise_daily_usd": "20",
+      "cycle_cap": "10 land days/cycle",
+      "checked_date": "2026-12-08",
+      "audit_url": "https://pointsandstays.com/airlines/international-roaming-vs-esim-mexico-caribbean-2026/"
+    },
+    {
+      "carrier": "Verizon TravelPass",
+      "mexico_canada_daily_usd": "6 (0 on Unlimited Ultimate)",
+      "caribbean_europe_daily_usd": "12",
+      "cruise_daily_usd": "Separate cruise pass",
+      "cycle_cap": "5 GB/day high-speed",
+      "checked_date": "2026-12-08",
+      "audit_url": "https://pointsandstays.com/airlines/international-roaming-vs-esim-mexico-caribbean-2026/"
+    },
+    {
+      "carrier": "T-Mobile Postpaid",
+      "mexico_canada_daily_usd": "0 (5-30 GB high-speed)",
+      "caribbean_europe_daily_usd": "0 slow or 5 GB on top tiers",
+      "cruise_daily_usd": "Separate cruise pass",
+      "cycle_cap": "No overage fees",
+      "checked_date": "2026-12-08",
+      "audit_url": "https://pointsandstays.com/airlines/international-roaming-vs-esim-mexico-caribbean-2026/"
+    }
+  ]
+}

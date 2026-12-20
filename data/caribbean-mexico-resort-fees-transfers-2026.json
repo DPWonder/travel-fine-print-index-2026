@@ -1,0 +1,46 @@
+{
+  "dataset": "caribbean-mexico-resort-fees-transfers-2026",
+  "title": "Caribbean & Mexico Mandatory Tourist Taxes & Airport Transfers (2026)",
+  "license": "CC BY 4.0",
+  "checked_date": "2026-12-08",
+  "source_site": "https://pointsandstays.com",
+  "row_count": 3,
+  "columns": [
+    "destination",
+    "mandatory_tourist_tax",
+    "municipal_sanitation_tax",
+    "typical_private_transfer_rt_usd",
+    "official_portal",
+    "checked_date",
+    "audit_url"
+  ],
+  "rows": [
+    {
+      "destination": "Cancun / Playa Mujeres (Mexico)",
+      "mandatory_tourist_tax": "VISITAX ~285-293 MXN/person (~$15-$18)",
+      "municipal_sanitation_tax": "~80-82 MXN/room/night (~$4-$5)",
+      "typical_private_transfer_rt_usd": "90-140",
+      "official_portal": "https://visitax.gob.mx",
+      "checked_date": "2026-12-08",
+      "audit_url": "https://pointsandstays.com/resorts/cancun-riviera-maya-hidden-fees-visitax-sargassum-2026/"
+    },
+    {
+      "destination": "Punta Cana (Dominican Republic)",
+      "mandatory_tourist_tax": "E-Ticket $0 FREE",
+      "municipal_sanitation_tax": "None",
+      "typical_private_transfer_rt_usd": "60-130",
+      "official_portal": "https://eticket.migracion.gob.do",
+      "checked_date": "2026-12-08",
+      "audit_url": "https://pointsandstays.com/resorts/punta-cana-all-inclusive-hidden-fees-eticket-transfers-2026/"
+    },
+    {
+      "destination": "Montego Bay / Negril (Jamaica)",
+      "mandatory_tourist_tax": "Included in airfare; check 10-15% package service charges",
+      "municipal_sanitation_tax": "None",
+      "typical_private_transfer_rt_usd": "50-220",
+      "official_portal": "https://www.vipattractions.com",
+      "checked_date": "2026-12-08",
+      "audit_url": "https://pointsandstays.com/resorts/jamaica-all-inclusive-airport-transfers-montego-bay-vs-negril-2026/"
+    }
+  ]
+}

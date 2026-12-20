@@ -1,0 +1,50 @@
+{
+  "dataset": "hotel-resort-fee-waivers-2026",
+  "title": "Hotel Loyalty Resort-Fee Waivers & 5th-Night-Free Rules (2026)",
+  "license": "CC BY 4.0",
+  "checked_date": "2026-12-08",
+  "source_site": "https://pointsandstays.com",
+  "row_count": 4,
+  "columns": [
+    "loyalty_program",
+    "waived_on_100pct_points",
+    "waived_on_cash_stays",
+    "fifth_night_free",
+    "checked_date",
+    "source_url"
+  ],
+  "rows": [
+    {
+      "loyalty_program": "World of Hyatt",
+      "waived_on_100pct_points": "Yes (all members)",
+      "waived_on_cash_stays": "Globalist only",
+      "fifth_night_free": "No",
+      "checked_date": "2026-12-08",
+      "source_url": "https://pointsandstays.com/hotel-cards/which-hotel-programs-waive-resort-fees-on-points-2026/"
+    },
+    {
+      "loyalty_program": "Hilton Honors",
+      "waived_on_100pct_points": "Yes (100% points or FNR only)",
+      "waived_on_cash_stays": "No",
+      "fifth_night_free": "Yes (Silver+ status)",
+      "checked_date": "2026-12-08",
+      "source_url": "https://pointsandstays.com/hotel-cards/which-hotel-programs-waive-resort-fees-on-points-2026/"
+    },
+    {
+      "loyalty_program": "Marriott Bonvoy",
+      "waived_on_100pct_points": "No",
+      "waived_on_cash_stays": "No",
+      "fifth_night_free": "Yes (all members)",
+      "checked_date": "2026-12-08",
+      "source_url": "https://pointsandstays.com/hotel-cards/which-hotel-programs-waive-resort-fees-on-points-2026/"
+    },
+    {
+      "loyalty_program": "IHG One Rewards",
+      "waived_on_100pct_points": "No",
+      "waived_on_cash_stays": "No",
+      "fifth_night_free": "4th night free (cardholders)",
+      "checked_date": "2026-12-08",
+      "source_url": "https://pointsandstays.com/hotel-cards/which-hotel-programs-waive-resort-fees-on-points-2026/"
+    }
+  ]
+}

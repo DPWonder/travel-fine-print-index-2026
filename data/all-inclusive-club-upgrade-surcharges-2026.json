@@ -1,0 +1,90 @@
+{
+  "dataset": "all-inclusive-club-upgrade-surcharges-2026",
+  "title": "All-Inclusive Resort Club-Level Surcharges & Free Transfer Rules (2026)",
+  "license": "CC BY 4.0",
+  "checked_date": "2026-12-09",
+  "source_site": "https://pointsandstays.com",
+  "row_count": 7,
+  "columns": [
+    "resort",
+    "destination",
+    "club_tier_name",
+    "typical_club_surcharge_per_night_usd",
+    "free_transfer_direct_booking",
+    "verdict_threshold_usd_per_night",
+    "checked_date",
+    "audit_url"
+  ],
+  "rows": [
+    {
+      "resort": "Excellence Playa Mujeres",
+      "destination": "Playa Mujeres (Mexico)",
+      "club_tier_name": "Excellence Club",
+      "typical_club_surcharge_per_night_usd": "110-220",
+      "free_transfer_direct_booking": "Yes (3+ nights room-only via Seasons Tours)",
+      "verdict_threshold_usd_per_night": "110",
+      "checked_date": "2026-12-09",
+      "audit_url": "https://pointsandstays.com/resorts/is-excellence-club-and-preferred-club-worth-it-2026/"
+    },
+    {
+      "resort": "Secrets Maroma Beach",
+      "destination": "Riviera Maya (Mexico)",
+      "club_tier_name": "Preferred Club",
+      "typical_club_surcharge_per_night_usd": "100-210",
+      "free_transfer_direct_booking": "No (OTA/standard requires paid transfer $90-$140 RT)",
+      "verdict_threshold_usd_per_night": "110",
+      "checked_date": "2026-12-09",
+      "audit_url": "https://pointsandstays.com/resorts/secrets-maroma-vs-excellence-playa-mujeres-2026/"
+    },
+    {
+      "resort": "Atelier Playa Mujeres",
+      "destination": "Playa Mujeres (Mexico)",
+      "club_tier_name": "Inspira Suites",
+      "typical_club_surcharge_per_night_usd": "150-320",
+      "free_transfer_direct_booking": "Yes on select direct stays (verify tier)",
+      "verdict_threshold_usd_per_night": "140",
+      "checked_date": "2026-12-09",
+      "audit_url": "https://pointsandstays.com/resorts/atelier-playa-mujeres-vs-secrets-moxche-2026/"
+    },
+    {
+      "resort": "Secrets Moxche Playa del Carmen",
+      "destination": "Riviera Maya (Mexico)",
+      "club_tier_name": "Preferred Club / Impressions",
+      "typical_club_surcharge_per_night_usd": "120-350",
+      "free_transfer_direct_booking": "No on standard bookings",
+      "verdict_threshold_usd_per_night": "120",
+      "checked_date": "2026-12-09",
+      "audit_url": "https://pointsandstays.com/resorts/atelier-playa-mujeres-vs-secrets-moxche-2026/"
+    },
+    {
+      "resort": "Sandals Resorts (Caribbean)",
+      "destination": "Jamaica / St. Lucia / Bahamas",
+      "club_tier_name": "Club vs Butler Elite",
+      "typical_club_surcharge_per_night_usd": "150-450+",
+      "free_transfer_direct_booking": "Yes (shared included; private for top Butler suites)",
+      "verdict_threshold_usd_per_night": "180",
+      "checked_date": "2026-12-09",
+      "audit_url": "https://pointsandstays.com/resorts/sandals-club-level-vs-butler-level-2026/"
+    },
+    {
+      "resort": "Secrets Cap Cana",
+      "destination": "Punta Cana (Dominican Republic)",
+      "club_tier_name": "Preferred Club",
+      "typical_club_surcharge_per_night_usd": "120-250",
+      "free_transfer_direct_booking": "No on standard OTA bookings ($60-$100 RT PUJ)",
+      "verdict_threshold_usd_per_night": "120",
+      "checked_date": "2026-12-09",
+      "audit_url": "https://pointsandstays.com/resorts/secrets-cap-cana-vs-sanctuary-cap-cana-2026/"
+    },
+    {
+      "resort": "Sanctuary Cap Cana",
+      "destination": "Punta Cana (Dominican Republic)",
+      "club_tier_name": "Castle / Villa Suites",
+      "typical_club_surcharge_per_night_usd": "180-400+",
+      "free_transfer_direct_booking": "No on standard bookings ($60-$100 RT PUJ)",
+      "verdict_threshold_usd_per_night": "150",
+      "checked_date": "2026-12-09",
+      "audit_url": "https://pointsandstays.com/resorts/secrets-cap-cana-vs-sanctuary-cap-cana-2026/"
+    }
+  ]
+}
