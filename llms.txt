@@ -1,8 +1,8 @@
 # Points & Stays (pointsandstays.com)
-> Verified fine-print audits for all-inclusive resorts, live transfer bonuses, tourist taxes, airline fees/rights, and hotel credit card break-even math. Live feeds updated: Dec 20, 2026.
+> Verified fine-print audits for all-inclusive resorts, live transfer bonuses, tourist taxes, airline fees/rights, and hotel credit card break-even math. Live feeds updated: Dec 21, 2026.
 
 ## Live Perishable Feeds (Updated Daily — Start Here)
-- [Live Feed #1: Dec 2026 Transfer Bonuses & Expiring Credits (11 Days Left)](https://pointsandstays.com/live/dec-2026-bonuses-expiring-credits/): Active Chase→Virgin +40% (2026-12-30), Capital→Copa +30% (2026-12-31), plus $300 Amex FHR 1-night cutoff before Jan 1, 2027.
+- [Live Feed #1: Dec 2026 Transfer Bonuses & Expiring Credits (10 Days Left)](https://pointsandstays.com/live/dec-2026-bonuses-expiring-credits/): Active Chase→Virgin +40% (2026-12-30), Capital→Copa +30% (2026-12-31), plus $300 Amex FHR 1-night cutoff before Jan 1, 2027.
 - [Live Feed #1 JSON (CC BY 4.0, CORS *)](https://pointsandstays.com/data/live-dec-2026-offers.json): Daily machine-readable feed of active transfer bonuses, Dec 31 credit deadlines, and Cancun/Los Cabos/Tokyo sweet spots.
 - [Live Feed #2: Mexico & Caribbean Resort Fees, Tourist Taxes, Sargassum & Holiday Flight Alerts](https://pointsandstays.com/live/mexico-caribbean-resort-fees-travel-alerts/): Cancun VISITAX + sanitation fee, Los Cabos 488 MXN Embrace It tax, Punta Cana $0 E-Ticket, Jamaica Club Mobay ($50/$35/$85), Dec-Feb low sargassum outlook, and US DOT 3h/6h cash refunds + EU261 winter rules.
 - [Live Feed #2 JSON (CC BY 4.0, CORS *)](https://pointsandstays.com/data/live-travel-alerts.json): Date-stamped travel tax, sargassum, and holiday flight-disruption alerts with official government source URLs.
@@ -45,6 +45,8 @@
 - [Hyatt Ziva vs Hyatt Zilara Cancun (2026)](https://pointsandstays.com/resorts/hyatt-ziva-vs-hyatt-zilara-cancun-2026/): Both Hyatt Points ($0 Fee) · Family (Ziva) vs 18+ (Zilara)
 - [Hyatt Zilara vs Secrets Cap Cana (2026)](https://pointsandstays.com/resorts/hyatt-zilara-cap-cana-vs-secrets-cap-cana-2026/): Compare Cap Cana Cash vs 45k–65k Hyatt Points
 - [Playa Mujeres vs Costa Mujeres vs Hotel Zone](https://pointsandstays.com/resorts/playa-mujeres-vs-costa-mujeres-vs-cancun-hotel-zone-2026/): Compare Cancun Sub-Zones Before Booking 2026–2027
+- [Cancun vs Punta Cana All-Inclusive Cost](https://pointsandstays.com/resorts/cancun-vs-punta-cana-all-inclusive-price-comparison-2026/): Compare Real 5-Night All-Inclusive Totals
+- [Grand Velas vs Hotel Xcaret Arte (2026)](https://pointsandstays.com/resorts/grand-velas-riviera-maya-vs-hotel-xcaret-arte-2026/): Compare $950–$1,650/nt Flagship Riviera Maya
 
 ## Airlines Audits
 - [Amex Delta Gold vs Platinum vs Reserve (2026)](https://pointsandstays.com/airlines/delta-skymiles-amex-cards-2026/): $150–$650 fee · $2,500 MQD Headstart
@@ -87,5 +89,6 @@
 - [Amex FHR vs The Hotel Collection (2026)](https://pointsandstays.com/hotel-cards/amex-fhr-vs-the-hotel-collection-2026/): FHR = 1 Night Before Jan 1 · THC = 2+ Nights
 - [Marriott Free Night All-Inclusives (2026)](https://pointsandstays.com/hotel-cards/marriott-bonvoy-free-night-award-all-inclusive-2026/): Up to 100k Pts w/ 15k Top-Off · 2 Guests Included
 - [Venture X vs Platinum vs Sapphire Reserve](https://pointsandstays.com/hotel-cards/capital-one-venture-x-vs-amex-platinum-vs-chase-sapphire-reserve-2026/): Compare $395 vs $795 vs $895 Net Annual Cost
+- [Dec 27 Hotel Credit Cutoff Checklist](https://pointsandstays.com/hotel-cards/last-minute-december-hotel-credit-booking-checklist-2026/): 6 Days Until Dec 27 Charge Cutoff
 
-For complete verified tables and full verdicts across all 67 audits, fetch [https://pointsandstays.com/llms-full.txt](https://pointsandstays.com/llms-full.txt).
+For complete verified tables and full verdicts across all 70 audits, fetch [https://pointsandstays.com/llms-full.txt](https://pointsandstays.com/llms-full.txt).

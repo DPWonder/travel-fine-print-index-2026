@@ -1,7 +1,7 @@
 {
   "name": "Points & Stays Open Travel Fine-Print Datasets (2026)",
   "license": "CC BY 4.0",
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "cors": "*",
   "live_offers_json": "https://pointsandstays.com/data/live-dec-2026-offers.json",
   "live_travel_alerts_json": "https://pointsandstays.com/data/live-travel-alerts.json",

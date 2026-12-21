@@ -1,5 +1,5 @@
 # Points & Stays — Complete Verified Travel Fine-Print Index
-Live Feeds Updated: Dec 20, 2026 | Site: https://pointsandstays.com
+Live Feeds Updated: Dec 21, 2026 | Site: https://pointsandstays.com
 
 ## Live Feed #1: Dec 2026 Bonuses & Expiring Credits (https://pointsandstays.com/live/dec-2026-bonuses-expiring-credits/)
 JSON Feed: https://pointsandstays.com/data/live-dec-2026-offers.json | Valid Through: 2026-12-31
@@ -11,7 +11,7 @@ JSON Feed: https://pointsandstays.com/data/live-dec-2026-offers.json | Valid Thr
 - Expiring Dec 31 Credit: Amex Platinum & Delta Reserve Annual Airline Fee Credit ($200) / Companion Check ($200) — Unused airline incidental fee credit forfeits at midnight Dec 31
 
 ## Live Feed #2: Mexico & Caribbean Resort Fees & Travel Alerts (https://pointsandstays.com/live/mexico-caribbean-resort-fees-travel-alerts/)
-JSON Feed: https://pointsandstays.com/data/live-travel-alerts.json | Updated: 2026-12-20
+JSON Feed: https://pointsandstays.com/data/live-travel-alerts.json | Updated: 2026-12-21
 - Tax/Entry [active]: Cancun / Playa Mujeres / Riviera Maya (Mexico) — VISITAX (~285-293 MXN / ~$15-$18 USD per traveler aged 4+) + municipal environmental sanitation tax (~80-82 MXN / ~$4-$5 per room/night at check-in) (https://www.visitax.gob.mx)
 - Tax/Entry [changed_recently]: Los Cabos / SJD (Baja California Sur, Mexico) — Mandatory 'Embrace It' tourist tax: 488 MXN (~$25-$28 USD) one-time per international visitor aged 13+ staying >24 hours (children <=12 exempt) (https://embraceit.bcs.gob.mx)
 - Tax/Entry [active]: Punta Cana / Cap Cana (Dominican Republic) — Official Dominican Republic E-Ticket is $0 FREE (arrival + departure QR codes within 72h; ignore $39-$79 paid reseller sites); $10 Tourist Card bundled in commercial airfare (https://eticket.migracion.gob.do)
@@ -442,6 +442,34 @@ Verdict: For calm, swimmable water and maximum natural shelter from sargassum se
 | Cancun Hotel Zone (North Corner) | Moderate-to-calm bay water (Ziva Peninsula) | 20–25 min from CUN · walkable to nightlife/shopping | Hyatt Ziva Cancun, Le Blanc Spa Resort Cancun |
 | Cancun Hotel Zone (East Kukulcan) | Strong open Atlantic surf · red-flag wave days common | 20–25 min from CUN · vibrant high-rise skyline | Hyatt Zilara Cancun, Live Aqua Cancun, Secrets The Vine |
 Warning: Many first-time travelers book East-facing Cancun Hotel Zone high-rises expecting gentle lagoon swimming—then face double-red-flag surf warnings and high-priced $90 walk-up airport taxis.
+
+## Cancun vs Punta Cana All-Inclusive Cost & Flights (2026–2027): Real 5-Night Budget Breakdown
+URL: https://pointsandstays.com/resorts/cancun-vs-punta-cana-all-inclusive-price-comparison-2026/ | Checked: 2026-12-21
+Verdict: On pure 5-night total trip cost for 2 adults, Punta Cana regularly undercuts Cancun by $250–$600 per trip—because Punta Cana has a $0 free Dominican Republic E-Ticket (vs Cancun's ~$17/person VISITAX + ~$5/night sanitation fee) and lower 15–25 minute airport transfers from PUJ. Choose Cancun / Playa Mujeres if calm, seaweed-sheltered swimming behind Isla Mujeres and top-tier culinary resorts justify the modest flight and tax premium.
+- Mandatory Entry Tax: CUN ~$17+ vs PUJ $0 Free
+- 5-Night 4.5★ Resort (2 Guests): $2,800 – $4,600 Total
+- Airport Transfer Time (RT): CUN $65–$130 · PUJ $40–$90
+- Cheapest Winter Window: Jan 5 – Jan 28 (Up to -30%)
+| Cost Line Item (5 Nights) | Cancun / Playa Mujeres (CUN) | Punta Cana / Cap Cana (PUJ) | Which Destination Wins |
+| All-Inclusive Resort Rate | $580 – $920/nt ($2,900–$4,600) | $490 – $840/nt ($2,450–$4,200) | Punta Cana saves ~$300–$500/stay |
+| Mandatory Govt Entry Tax | ~$17/person VISITAX + ~$5/nt eco fee (~$59) | $0 Official DR E-Ticket portal (free) | Punta Cana ($0 govt add-on) |
+| Round-Trip Private Van | $65 – $130 RT (25–55 min drive) | $40 – $90 RT (15–30 min drive) | Punta Cana (faster resort corridor) |
+| Ocean & Sargassum Shelter | Very calm behind Isla Mujeres (Playa Mujeres) | Calm Juanillo Beach (Cap Cana) / open Bávaro | Tie (zone-dependent) |
+Warning: Third-party lookalike websites ranking on Google Ads charge $39–$79 for the 100% free Dominican Republic E-Ticket and double the official ~$17 Cancun VISITAX fee.
+
+## Grand Velas Riviera Maya vs Hotel Xcaret Arte (2026): $1,000+/Night Food, Parks & Adults-Only Math
+URL: https://pointsandstays.com/resorts/grand-velas-riviera-maya-vs-hotel-xcaret-arte-2026/ | Checked: 2026-12-21
+Verdict: At $850–$1,650/night for 2 adults, both properties define Riviera Maya ultra-luxury—with completely opposite value equations. Pick Hotel Xcaret Arte (16+ adults-only) if you want unlimited All-Fun Inclusive access to Xcaret, Xel-Há, Xplor, and airport transfers included ($150–$250/day/person park value). Pick Grand Velas Riviera Maya (Zen vs Ambassador vs adults-only Grand Class) for Michelin-recognized fine dining, massive 1,000+ sq ft suites, and serene beachside service.
+- 2026 Cash Rate (2 Adults): $850 – $1,650 / Night
+- Age Policy: Xcaret Arte 16+ · Grand Class 18+
+- Included Airport Transfers?: Xcaret Yes (Xcaret Bus) · GV Extra
+- Park Admissions Included: Xcaret: All 9+ Parks ($0 Extra)
+| Category | Grand Velas Riviera Maya | Hotel Xcaret Arte (Adults 16+) | Better Value Pick |
+| Typical Nightly Cash Rate | $1,050 – $1,650/nt (2 guests) | $850 – $1,350/nt (2 guests) | Xcaret Arte saves ~$200–$350/nt |
+| Food & Culinary Tier | AAA Five Diamond + Michelin star dining | Artisanal Mexican + celebrity-chef lineup | Grand Velas (pure gastronomy) |
+| Excursions & Parks Value | Excursions paid extra ($120–$220 pp) | All Grupo Xcaret parks & ferries included | Xcaret Arte (massive park savings) |
+| Private CUN Transfer (~50 min) | Booked separately ($110–$160 RT private) | Included Xcaret shuttle OR private upgrade | Pre-book private van if skipping bus wait |
+Warning: Both properties sell out prime oceanfront categories months ahead and neither waives Quintana Roo's mandatory VISITAX (~$17 pp) or municipal sanitation fee (~$5/nt)—nor does Grand Velas include Xcaret parks or private CUN airport transfers.
 
 ## Delta SkyMiles Gold vs Platinum vs Reserve Amex (2026): Sky Club Cap, MQD Headstart & Companion Cert Math
 URL: https://pointsandstays.com/airlines/delta-skymiles-amex-cards-2026/ | Checked: 2026-12-20
@@ -992,3 +1020,18 @@ Verdict: At $395/year, Capital One Venture X has the easiest net break-even ($30
 | Amex Platinum ($895) | $600 FHR/THC ($300 H1 + $300 H2) + $200 Airline Fee | Centurion Lounge ($75k spend for free guests) | Strong ONLY if you naturally book 1-nt FHR before Dec 31 ($300) |
 | All-Inclusive Cash Benchmark | 0% portal markup on direct OTAs | Verify true all-in cash price first | Always compare direct cash rates vs portal quotes before redeeming |
 Warning: Overpaying a $195 authorized-user fee plus a $795–$895 primary fee wipes out $990+ up front—never count travel credits toward break-even if the card portal marks up the room rate.
+
+## Last-Minute December Credit Cutoff (Dec 27): Use $500+ Amex, Hilton & Marriott Hotel Credits Before Jan 1
+URL: https://pointsandstays.com/hotel-cards/last-minute-december-hotel-credit-booking-checklist-2026/ | Checked: 2026-12-21
+Verdict: With December 31 only 10 days away—and credit card charges needing 2–4 business days to post before midnight Dec 31—December 27 is the last safe date to lock in unused 2026 travel credits. Priority #1: book a prepaid 1-night Amex Platinum Fine Hotels + Resorts (FHR) stay before Jan 1, 2027 changes FHR from a 1-night minimum to a stricter rule, alongside your $200 airline incidental credit and $200 Hilton Aspire H2 resort credit.
+- Safe Charge Deadline: Dec 27, 2026 (2–4d Posting Buffer)
+- Amex Platinum H2 FHR Credit: $300 (Last 1-Night Window)
+- Hilton Aspire H2 Resort Credit: $200 (Eligible Resort Folio)
+- Amex Airline + Marriott Dining: $200 Airline + $25 Dec Dining
+| Card & Credit Name | Expiring Value | Must Post By / Cutoff Rule | Fastest Action Before Dec 27 |
+| Amex Platinum H2 FHR / THC Credit | $300 | Prepaid charge posted by Dec 31 (1-nt FHR ends Jan 1) | Book 1-nt prepaid 2027 FHR stay now |
+| Amex Platinum Airline Fee Credit | $200 | Posted by Dec 31 on 1 enrolled airline | Pay seat fees, checked bags, lounge passes |
+| Hilton Aspire H2 Resort Credit | $200 | Resort charge posted Jul 1 – Dec 31 | Spend on eligible Hilton resort folio/advance |
+| Marriott Brilliant Monthly Dining | $25 | Reset monthly Dec 1–31 (no rollover) | Use at any qualifying restaurant by Dec 29 |
+| Chase Sapphire Reserve Travel Credit | $300 | Cardmember-year based (check app) | Verify anniversary date before Jan trips |
+Warning: Wait until Dec 30 or Dec 31 to charge a travel credit and merchant settlement routinely lands on Jan 1 or Jan 2—causing the charge to wipe out 2027 credit or forfeit $300–$500 forever.
