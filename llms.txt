@@ -1,8 +1,8 @@
 # Points & Stays (pointsandstays.com)
-> Verified fine-print audits for all-inclusive resorts, live transfer bonuses, tourist taxes, airline fees/rights, and hotel credit card break-even math. Live feeds updated: Dec 22, 2026.
+> Verified fine-print audits for all-inclusive resorts, live transfer bonuses, tourist taxes, airline fees/rights, and hotel credit card break-even math. Live feeds updated: Dec 23, 2026.
 
 ## Live Perishable Feeds (Updated Daily — Start Here)
-- [Live Feed #1: Dec 2026 Transfer Bonuses & Expiring Credits (9 Days Left)](https://pointsandstays.com/live/dec-2026-bonuses-expiring-credits/): Active Chase→Virgin +40% (2026-12-30), Capital→Copa +30% (2026-12-31), plus $300 Amex FHR 1-night cutoff before Jan 1, 2027.
+- [Live Feed #1: Dec 2026 Transfer Bonuses & Expiring Credits (8 Days Left)](https://pointsandstays.com/live/dec-2026-bonuses-expiring-credits/): Active Chase→Virgin +40% (2026-12-30), Capital→Copa +30% (2026-12-31), plus $300 Amex FHR 1-night cutoff before Jan 1, 2027.
 - [Live Feed #1 JSON (CC BY 4.0, CORS *)](https://pointsandstays.com/data/live-dec-2026-offers.json): Daily machine-readable feed of active transfer bonuses, Dec 31 credit deadlines, and Cancun/Los Cabos/Tokyo sweet spots.
 - [Live Feed #2: Mexico & Caribbean Resort Fees, Tourist Taxes, Sargassum & Holiday Flight Alerts](https://pointsandstays.com/live/mexico-caribbean-resort-fees-travel-alerts/): Cancun VISITAX + sanitation fee, Los Cabos 488 MXN Embrace It tax, Punta Cana $0 E-Ticket, Jamaica Club Mobay ($50/$35/$85), Dec-Feb low sargassum outlook, and US DOT 3h/6h cash refunds + EU261 winter rules.
 - [Live Feed #2 JSON (CC BY 4.0, CORS *)](https://pointsandstays.com/data/live-travel-alerts.json): Date-stamped travel tax, sargassum, and holiday flight-disruption alerts with official government source URLs.
@@ -16,11 +16,11 @@
 - [Verification Methodology & Disclosure](https://pointsandstays.com/methodology/): Primary-source audit process and commercial FTC disclosure.
 
 ## Hotel Cards Audits
-- [Chase Sapphire Jan 7, 2027 Referral Rule Change](https://pointsandstays.com/hotel-cards/chase-sapphire-january-2027-referral-rule-change/): Cutoff: Jan 7, 2027 · New Sapphire only
-- [Amex Platinum $300 FHR vs $600 Cutoff (2026)](https://pointsandstays.com/hotel-cards/amex-platinum-hotel-collection-fhr-credit-2026/): $300 H2 expires Dec 31 · 2-night FHR rule Jan 1, 2027
 - [Amex $200 Airline & $300 FHR Cutoff (2026)](https://pointsandstays.com/hotel-cards/amex-platinum-200-airline-fee-credit-vs-300-fhr-credit-december-2026/): Dec 27 Cutoff · $500+ Expiring Credits
 - [Hilton Aspire $200 Resort Credit Cutoff (Dec 2026)](https://pointsandstays.com/hotel-cards/hilton-aspire-200-resort-credit-eligible-list-december-2026/): Dec 27 Cutoff · $250 Expiring Hilton Credits
 - [Dec 27 Hotel Credit Cutoff Checklist](https://pointsandstays.com/hotel-cards/last-minute-december-hotel-credit-booking-checklist-2026/): 6 Days Until Dec 27 Charge Cutoff
+- [Chase Sapphire Jan 7, 2027 Referral Rule Change](https://pointsandstays.com/hotel-cards/chase-sapphire-january-2027-referral-rule-change/): Cutoff: Jan 7, 2027 · New Sapphire only
+- [Amex Platinum $300 FHR vs $600 Cutoff (2026)](https://pointsandstays.com/hotel-cards/amex-platinum-hotel-collection-fhr-credit-2026/): $300 H2 expires Dec 31 · 2-night FHR rule Jan 1, 2027
 - [Marriott Brilliant 85k Free Night Best Uses (2026)](https://pointsandstays.com/hotel-cards/marriott-bonvoy-brilliant-85k-free-night-best-uses-2026/): 85k FNA + 15k Top-Off = 100k/nt · Resort Fees Apply
 - [Venture X vs Platinum vs Sapphire Reserve](https://pointsandstays.com/hotel-cards/capital-one-venture-x-vs-amex-platinum-vs-chase-sapphire-reserve-2026/): Compare $395 vs $795 vs $895 Net Annual Cost
 - [All-Inclusive Resorts w/ Chase Points (2026)](https://pointsandstays.com/hotel-cards/chase-sapphire-hyatt-all-inclusive-guide-2026/): 1:1 to Hyatt · 12k–85k pts/nt
@@ -75,10 +75,11 @@
 - [Cancun Resorts Where Teens Stay Free (2026)](https://pointsandstays.com/resorts/cancun-resorts-where-kids-and-teens-stay-free-2026/): Saves $1,200-$2,400 for families
 
 ## Airlines Audits
+- [Amex Delta Gold vs Platinum vs Reserve (2026)](https://pointsandstays.com/airlines/delta-skymiles-amex-cards-2026/): $150–$650 fee · $2,500 MQD Headstart
 - [Centurion vs Sky Club vs Priority Pass](https://pointsandstays.com/airlines/airport-lounge-access-comparison-2026/): 15 Sky Club visits · $50 guest fees
+- [Southwest Companion Pass 2026 vs 2027 Change](https://pointsandstays.com/airlines/southwest-companion-pass-2026-vs-2027-rule-change/): Dec 31, 2026 deadline · 140k TQPs in 2027
 - [Delta Companion Cert Mexico & Caribbean 2026](https://pointsandstays.com/airlines/delta-companion-certificate-caribbean-mexico-routes-2026/): 2-for-1 Caribbean/Mexico · $22-$250 taxes
 - [United Basic Economy Carry-On Rules (2026)](https://pointsandstays.com/airlines/united-basic-economy-carry-on-bag-rules-2026/): $75 gate penalty + $45-$50 bag fee
-- [Amex Delta Gold vs Platinum vs Reserve (2026)](https://pointsandstays.com/airlines/delta-skymiles-amex-cards-2026/): $150–$650 fee · $2,500 MQD Headstart
 - [Best Cards for Free Checked Bags (2026)](https://pointsandstays.com/airlines/best-credit-cards-for-free-checked-bags-2026/): $180 saved per couple / trip
 - [Airline Baggage Fees 2026: Checked & Carry-On](https://pointsandstays.com/airlines/us-airline-baggage-basic-economy-fees-2026/): $45 1st bag across all 5 carriers
 - [Southwest Bag Fees & Assigned Seating (2026)](https://pointsandstays.com/airlines/southwest-basic-bag-fees-assigned-seating-2026/): Compare Card Waivers + Main Cabin Break-Even (2026)
@@ -87,7 +88,6 @@
 - [Flight Delay Cash: US DOT & EU261 (2026)](https://pointsandstays.com/airlines/flight-delay-refund-compensation-us-dot-eu261-2026/): 3h/6h US refund · Up to €600 EU261
 - [United Basic Economy vs Economy Worth It? (2026)](https://pointsandstays.com/airlines/united-basic-economy-vs-economy-worth-upgrading-2026/): United BE · $70–$100 Upgrade Math
 - [Delta Companion Certificate Fare Classes (2026)](https://pointsandstays.com/airlines/delta-companion-certificate-not-working-eligible-fare-classes-2026/): Main: L/U/T/X/V · First: I/Z
-- [Southwest Companion Pass 2026 vs 2027 Change](https://pointsandstays.com/airlines/southwest-companion-pass-2026-vs-2027-rule-change/): Dec 31, 2026 deadline · 140k TQPs in 2027
 - [US Carrier Roaming ($12/d) vs eSIM (2026)](https://pointsandstays.com/airlines/international-roaming-vs-esim-mexico-caribbean-2026/): $84/wk roaming vs $9-$15 eSIM
 - [Holiday Flight Delay & Refund Rights (Dec 2026)](https://pointsandstays.com/airlines/holiday-flight-delay-cancellation-rights-2026/): 3h US refund · Up to $500 card delay
 

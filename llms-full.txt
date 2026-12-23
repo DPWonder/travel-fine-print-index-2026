@@ -1,5 +1,5 @@
 # Points & Stays — Complete Verified Travel Fine-Print Index
-Live Feeds Updated: Dec 22, 2026 | Site: https://pointsandstays.com
+Live Feeds Updated: Dec 23, 2026 | Site: https://pointsandstays.com
 
 ## Live Feed #1: Dec 2026 Bonuses & Expiring Credits (https://pointsandstays.com/live/dec-2026-bonuses-expiring-credits/)
 JSON Feed: https://pointsandstays.com/data/live-dec-2026-offers.json | Valid Through: 2026-12-31
@@ -11,7 +11,7 @@ JSON Feed: https://pointsandstays.com/data/live-dec-2026-offers.json | Valid Thr
 - Expiring Dec 31 Credit: Amex Platinum & Delta Reserve Annual Airline Fee Credit ($200) / Companion Check ($200) — Unused airline incidental fee credit forfeits at midnight Dec 31
 
 ## Live Feed #2: Mexico & Caribbean Resort Fees & Travel Alerts (https://pointsandstays.com/live/mexico-caribbean-resort-fees-travel-alerts/)
-JSON Feed: https://pointsandstays.com/data/live-travel-alerts.json | Updated: 2026-12-22
+JSON Feed: https://pointsandstays.com/data/live-travel-alerts.json | Updated: 2026-12-23
 - Tax/Entry [active]: Cancun / Playa Mujeres / Riviera Maya (Mexico) — VISITAX (~285-293 MXN / ~$15-$18 USD per traveler aged 4+) + municipal environmental sanitation tax (~80-82 MXN / ~$4-$5 per room/night at check-in) (https://www.visitax.gob.mx)
 - Tax/Entry [changed_recently]: Los Cabos / SJD (Baja California Sur, Mexico) — Mandatory 'Embrace It' tourist tax: 488 MXN (~$25-$28 USD) one-time per international visitor aged 13+ staying >24 hours (children <=12 exempt) (https://embraceit.bcs.gob.mx)
 - Tax/Entry [active]: Punta Cana / Cap Cana (Dominican Republic) — Official Dominican Republic E-Ticket is $0 FREE (arrival + departure QR codes within 72h; ignore $39-$79 paid reseller sites); $10 Tourist Card bundled in commercial airfare (https://eticket.migracion.gob.do)
@@ -22,6 +22,50 @@ JSON Feed: https://pointsandstays.com/data/live-travel-alerts.json | Updated: 20
 - Sargassum/Beach [active]: Los Cabos (Pacific & Sea of Cortez) — Zero Atlantic sargassum year-round; winter ocean-safety watch is surf/undertow flags rather than seaweed
 - Flight Rule [active]: US DOT Automatic Cash Refund Rule — Canceled flight or significant delay (>= 3 hours domestic, >= 6 hours international) when passenger declines rebooking or travel voucher
 - Flight Rule [watch]: EU261 / UK261 Winter Flight Compensation — Arrival delay >= 3 hours or short-notice cancellation within carrier control on flights departing EU/UK airports (any airline) or arriving EU/UK on EU/UK carriers
+
+## Amex Platinum Dec 31 Expiring Credits Checklist (2026): Burn Your $200 Airline Credit + $300 FHR Credit Before Dec 27
+URL: https://pointsandstays.com/hotel-cards/amex-platinum-200-airline-fee-credit-vs-300-fhr-credit-december-2026/ | Checked: 2026-12-23
+Verdict: Verified Dec 23, 2026: Amex Platinum cardholders have 8 days until Dec 31 (Dec 27 safe charge cutoff, 4 days left) before BOTH the $200 Airline Credit and $300 H2 FHR 1-night credit expire. Effective Jan 1, 2027, FHR switches to a 2-night minimum stay, so prepaid 1-night bookings must charge by Dec 27 to post cleanly in 2026.
+- Safe Charge Cutoff Date: December 27, 2026 (Posting Buffer)
+- H2 FHR / THC Hotel Credit: $300 (Prepaid Booking Required)
+- Annual Airline Fee Credit: $200 (1 Enrolled Airline Only)
+- Unused Dec 31 Balance: $0 Rollover (Forfeits Jan 1)
+| Expiring Credit | Value | Must Enroll First? | What Actually Triggers It (Dec 2026) | Safe Cutoff |
+| Fine Hotels + Resorts (FHR) / THC Credit | $300 (H2) | No (must book via Amex Travel) | Prepaid 1-night FHR stay or 2-night THC stay—even for a 2027 travel date | Dec 27, 2026 |
+| Airline Incidental Fee Credit | $200 / yr | YES (select 1 US airline first) | Seat selection, checked bags, lounge day passes, onboard food (NOT direct airfare) | Dec 27, 2026 |
+| Saks Fifth Avenue H2 Credit | $50 (H2) | YES (enroll in Benefits tab) | Saks.com or in-store purchase (must SHIP and bill before Dec 31) | Dec 24, 2026 |
+| Uber Cash (December Bonus) | $35 (Dec) | Link card in Uber app | Uber rides or Uber Eats pickup/delivery before 11:59 PM Dec 31 | Dec 31, 2026 |
+Warning: Canceling a prepaid 2026 FHR booking in January 2027 triggers an automatic Amex clawback of the $300 statement credit—and because the calendar year has rolled over, you lose the 2026 credit permanently. Only prepay a 2027 stay date you actually intend to take.
+
+## Hilton Aspire $200 Resort Credit & $50 Flight Credit (Dec 2026): Eligible List & Dec 27 Cutoff
+URL: https://pointsandstays.com/hotel-cards/hilton-aspire-200-resort-credit-eligible-list-december-2026/ | Checked: 2026-12-23
+Verdict: Verified Dec 22, 2026: Hilton Aspire cardholders have 8 days left until Dec 31 (Dec 27 safe charge cutoff) to use $250 in expiring H2 $200 Hilton Resort + Q4 $50 Flight credits, which never roll over. Only properties on Hilton official participating Resorts directory paid via non-Advance-Purchase resort folio charges trigger the $200 credit—run the property and rate filter below before booking.
+- H2 Hilton Resort Credit: $200 (Jul 1 – Dec 31 · No Rollover)
+- Q4 Flight Credit: $50 (Oct 1 – Dec 31 · Direct Airline)
+- Safe Charge Cutoff: December 27, 2026 (Posting Buffer)
+- Must Book On Official List: hilton.com/en/resorts Only
+| Participating Hilton Resort | Region | All-Inclusive? | Key Fine Print for $200 Credit |
+| Hilton Cancun, an All-Inclusive Resort | Cancun / Riviera Maya | Yes | Confirm deposit is charged directly by property (not OTA) |
+| Hilton Cancun Mar Caribe | Cancun Hotel Zone | Yes | Eligible direct room rate, spa, cabanas & incidentals |
+| Hilton Vallarta Riviera / Los Cabos | Pacific Mexico | Varies | Check hilton.com/en/resorts for exact property code |
+| Hilton La Romana / Tulum | DR / Riviera Maya | Yes | Compare live OTA cash price vs Hilton direct member rate |
+| US Resort Escapes (Las Vegas / Orlando / Hawaii) | United States | No | Conrad/Crockfords/Hilton Hawaiian Village work for 1-night deposit |
+Warning: Unlike the Amex Platinum $200 airline fee credit, the Hilton Aspire $50 quarterly flight credit DOES work on regular direct airline tickets purchased directly from an airline (up to $50/quarter, $200/year total). However, charges MUST POST by Dec 31, 2026—never wait past Dec 27.
+
+## Last-Minute December Credit Cutoff (Dec 27): Use $500+ Amex, Hilton & Marriott Hotel Credits Before Jan 1
+URL: https://pointsandstays.com/hotel-cards/last-minute-december-hotel-credit-booking-checklist-2026/ | Checked: 2026-12-23
+Verdict: Verified Dec 23, 2026: With December 31 only 8 days away—and card charges needing 2–4 business days to post—December 27 (4 days left) is the last safe date to lock in unused 2026 travel credits. Priority #1: book a prepaid 1-night Amex Platinum FHR stay before Jan 1 adds a 2-night minimum, alongside your $200 airline and $200 Hilton Aspire resort credits.
+- Safe Charge Deadline: Dec 27, 2026 (2–4d Posting Buffer)
+- Amex Platinum H2 FHR Credit: $300 (Last 1-Night Window)
+- Hilton Aspire H2 Resort Credit: $200 (Eligible Resort Folio)
+- Amex Airline + Marriott Dining: $200 Airline + $25 Dec Dining
+| Card & Credit Name | Expiring Value | Must Post By / Cutoff Rule | Fastest Action Before Dec 27 |
+| Amex Platinum H2 FHR / THC Credit | $300 | Prepaid charge posted by Dec 31 (1-nt FHR ends Jan 1) | Book 1-nt prepaid 2027 FHR stay now |
+| Amex Platinum Airline Fee Credit | $200 | Posted by Dec 31 on 1 enrolled airline | Pay seat fees, checked bags, lounge passes |
+| Hilton Aspire H2 Resort Credit | $200 | Resort charge posted Jul 1 – Dec 31 | Spend on eligible Hilton resort folio/advance |
+| Marriott Brilliant Monthly Dining | $25 | Reset monthly Dec 1–31 (no rollover) | Use at any qualifying restaurant by Dec 29 |
+| Chase Sapphire Reserve Travel Credit | $300 | Cardmember-year based (check app) | Verify anniversary date before Jan trips |
+Warning: Wait until Dec 30 or Dec 31 to charge a travel credit and merchant settlement routinely lands on Jan 1 or Jan 2—causing the charge to wipe out 2027 credit or forfeit $300–$500 forever.
 
 ## Chase Sapphire January 7, 2027 Referral Rule Change: Exact Cutoff & What Ends for Current Cardholders
 URL: https://pointsandstays.com/hotel-cards/chase-sapphire-january-2027-referral-rule-change/ | Checked: 2026-12-22
@@ -49,50 +93,6 @@ Verdict: Verified Dec 22, 2026: Through Dec 31, 2026, prepaid Amex Platinum Fine
 | Airbnb Luxe | 2-night minimum (prepaid) | 2-night minimum (prepaid) | Eligible toward $600 lodging credit |
 | Pay at Hotel Bookings | Ineligible ($0 credit) | Ineligible ($0 credit) | Must choose prepaid 'Pay Now' on Amex Travel |
 Warning: Wait until Dec 31 and a delayed merchant post date on Jan 1–2 will burn your H1 2027 $300 credit instead of your expiring H2 2026 credit. Book at least 4–5 days before year-end.
-
-## Amex Platinum Dec 31 Expiring Credits Checklist (2026): Burn Your $200 Airline Credit + $300 FHR Credit Before Dec 27
-URL: https://pointsandstays.com/hotel-cards/amex-platinum-200-airline-fee-credit-vs-300-fhr-credit-december-2026/ | Checked: 2026-12-22
-Verdict: Amex Platinum cardholders face a hard calendar-year forfeit at midnight Dec 31, 2026 on BOTH the $200 Airline Incidental Fee Credit AND the $300 H2 Fine Hotels + Resorts (FHR) / The Hotel Collection credit—and December 2026 is the FINAL window to trigger the $300 FHR credit on a 1-night stay before the stricter 2027 minimum-stay rules take effect. Charge every qualifying transaction by December 27, 2026 so merchant posting delays do not accidentally burn your 2027 allowance.
-- Safe Charge Cutoff Date: December 27, 2026 (Posting Buffer)
-- H2 FHR / THC Hotel Credit: $300 (Prepaid Booking Required)
-- Annual Airline Fee Credit: $200 (1 Enrolled Airline Only)
-- Unused Dec 31 Balance: $0 Rollover (Forfeits Jan 1)
-| Expiring Credit | Value | Must Enroll First? | What Actually Triggers It (Dec 2026) | Safe Cutoff |
-| Fine Hotels + Resorts (FHR) / THC Credit | $300 (H2) | No (must book via Amex Travel) | Prepaid 1-night FHR stay or 2-night THC stay—even for a 2027 travel date | Dec 27, 2026 |
-| Airline Incidental Fee Credit | $200 / yr | YES (select 1 US airline first) | Seat selection, checked bags, lounge day passes, onboard food (NOT direct airfare) | Dec 27, 2026 |
-| Saks Fifth Avenue H2 Credit | $50 (H2) | YES (enroll in Benefits tab) | Saks.com or in-store purchase (must SHIP and bill before Dec 31) | Dec 24, 2026 |
-| Uber Cash (December Bonus) | $35 (Dec) | Link card in Uber app | Uber rides or Uber Eats pickup/delivery before 11:59 PM Dec 31 | Dec 31, 2026 |
-Warning: Canceling a prepaid 2026 FHR booking in January 2027 triggers an automatic Amex clawback of the $300 statement credit—and because the calendar year has rolled over, you lose the 2026 credit permanently. Only prepay a 2027 stay date you actually intend to take.
-
-## Hilton Aspire $200 Resort Credit & $50 Flight Credit (Dec 2026): Eligible List & Dec 27 Cutoff
-URL: https://pointsandstays.com/hotel-cards/hilton-aspire-200-resort-credit-eligible-list-december-2026/ | Checked: 2026-12-22
-Verdict: Verified Dec 22, 2026: Hilton Aspire cardholders have 9 days left until Dec 31 (Dec 27 safe charge cutoff) to use $250 in expiring H2 $200 Hilton Resort + Q4 $50 Flight credits, which never roll over. Only properties on Hilton official participating Resorts directory paid via non-Advance-Purchase resort folio charges trigger the $200 credit—run the property and rate filter below before booking.
-- H2 Hilton Resort Credit: $200 (Jul 1 – Dec 31 · No Rollover)
-- Q4 Flight Credit: $50 (Oct 1 – Dec 31 · Direct Airline)
-- Safe Charge Cutoff: December 27, 2026 (Posting Buffer)
-- Must Book On Official List: hilton.com/en/resorts Only
-| Participating Hilton Resort | Region | All-Inclusive? | Key Fine Print for $200 Credit |
-| Hilton Cancun, an All-Inclusive Resort | Cancun / Riviera Maya | Yes | Confirm deposit is charged directly by property (not OTA) |
-| Hilton Cancun Mar Caribe | Cancun Hotel Zone | Yes | Eligible direct room rate, spa, cabanas & incidentals |
-| Hilton Vallarta Riviera / Los Cabos | Pacific Mexico | Varies | Check hilton.com/en/resorts for exact property code |
-| Hilton La Romana / Tulum | DR / Riviera Maya | Yes | Compare live OTA cash price vs Hilton direct member rate |
-| US Resort Escapes (Las Vegas / Orlando / Hawaii) | United States | No | Conrad/Crockfords/Hilton Hawaiian Village work for 1-night deposit |
-Warning: Unlike the Amex Platinum $200 airline fee credit, the Hilton Aspire $50 quarterly flight credit DOES work on regular direct airline tickets purchased directly from an airline (up to $50/quarter, $200/year total). However, charges MUST POST by Dec 31, 2026—never wait past Dec 27.
-
-## Last-Minute December Credit Cutoff (Dec 27): Use $500+ Amex, Hilton & Marriott Hotel Credits Before Jan 1
-URL: https://pointsandstays.com/hotel-cards/last-minute-december-hotel-credit-booking-checklist-2026/ | Checked: 2026-12-22
-Verdict: With December 31 only 9 days away—and credit card charges needing 2–4 business days to post before midnight Dec 31—December 27 is the last safe date to lock in unused 2026 travel credits. Priority #1: book a prepaid 1-night Amex Platinum Fine Hotels + Resorts (FHR) stay before Jan 1, 2027 changes FHR from a 1-night minimum to a stricter rule, alongside your $200 airline incidental credit and $200 Hilton Aspire H2 resort credit.
-- Safe Charge Deadline: Dec 27, 2026 (2–4d Posting Buffer)
-- Amex Platinum H2 FHR Credit: $300 (Last 1-Night Window)
-- Hilton Aspire H2 Resort Credit: $200 (Eligible Resort Folio)
-- Amex Airline + Marriott Dining: $200 Airline + $25 Dec Dining
-| Card & Credit Name | Expiring Value | Must Post By / Cutoff Rule | Fastest Action Before Dec 27 |
-| Amex Platinum H2 FHR / THC Credit | $300 | Prepaid charge posted by Dec 31 (1-nt FHR ends Jan 1) | Book 1-nt prepaid 2027 FHR stay now |
-| Amex Platinum Airline Fee Credit | $200 | Posted by Dec 31 on 1 enrolled airline | Pay seat fees, checked bags, lounge passes |
-| Hilton Aspire H2 Resort Credit | $200 | Resort charge posted Jul 1 – Dec 31 | Spend on eligible Hilton resort folio/advance |
-| Marriott Brilliant Monthly Dining | $25 | Reset monthly Dec 1–31 (no rollover) | Use at any qualifying restaurant by Dec 29 |
-| Chase Sapphire Reserve Travel Credit | $300 | Cardmember-year based (check app) | Verify anniversary date before Jan trips |
-Warning: Wait until Dec 30 or Dec 31 to charge a travel credit and merchant settlement routinely lands on Jan 1 or Jan 2—causing the charge to wipe out 2027 credit or forfeit $300–$500 forever.
 
 ## Marriott Bonvoy Brilliant 85,000-Point Free Night Award (2026): 100k Top-Off Rules & Highest-Value Redemptions
 URL: https://pointsandstays.com/hotel-cards/marriott-bonvoy-brilliant-85k-free-night-best-uses-2026/ | Checked: 2026-12-20
@@ -828,9 +828,26 @@ Verdict: At most Cancun and Riviera Maya all-inclusive resorts (including Hyatt 
 | Marriott Cancun All-Inclusive | Varies by rate | Child tier under 12 | 13+ | Standard Marriott points cover 2 guests; verify extra-guest cash fee |
 Warning: Never search an all-inclusive resort with '2 Adults' and plan to add kids at check-in—front desks charge walk-up per-person nightly fees that are far higher than pre-booked family rates.
 
+## Delta SkyMiles Gold vs Platinum vs Reserve Amex (2026): Sky Club Cap, MQD Headstart & Companion Cert Math
+URL: https://pointsandstays.com/airlines/delta-skymiles-amex-cards-2026/ | Checked: 2026-12-23
+Verdict: Verified Dec 23, 2026: Pick Delta Gold ($150/yr, $0 yr 1) for free $45 checked bags for up to 8 companions; pick Delta Platinum ($350/yr) for the $2,500 MQD Headstart + Main Cabin Companion Certificate; pay $650 for Delta Reserve only if you use First Class Companion tickets and 15 Sky Club visits.
+- Annual Fees (2026): $0→$150 / $350 / $650
+- MQD Headstart: $0 / $2,500 / $2,500
+- Sky Club Visits: Reserve only: 15/yr
+| Feature | Delta SkyMiles Gold | Delta SkyMiles Platinum | Delta SkyMiles Reserve |
+| Annual Fee | $0 intro yr 1, then $150 | $350 | $650 |
+| MQD Headstart (Annual) | None | $2,500 MQDs | $2,500 MQDs |
+| Delta Sky Club Access | None | None | 15 visits/Medallion Year (unlimited at $75k spend) |
+| Sky Club Guest Fee | N/A | N/A | $50/guest (up to 2 guests/visit) |
+| Renewal Companion Certificate | None | Main Cabin (US, Caribbean, Central America) | First Class, Comfort+, or Main Cabin (US, Mexico, Caribbean, Central America) |
+| Companion Cert Taxes/Fees | N/A | $22–$250 (up to 4 segments) | $22–$250 (up to 4 segments) |
+| First Checked Bag Free | Yes ($45/way saved × up to 9 on PNR) | Yes ($45/way saved × up to 9 on PNR) | Yes ($45/way saved × up to 9 on PNR) |
+| Basic Economy Eligible for Cert? | N/A | No (Main Cabin+ only) | No (Main Cabin+ only) |
+Warning: Referral bonus miles from Amex Delta cards are redeemable SkyMiles—they do NOT count as Medallion Qualification Dollars (MQDs) toward Delta status. Use MQD Headstart + card spend for status.
+
 ## Airport Lounge Access in 2026: Amex Centurion vs Delta Sky Club vs Priority Pass (Guest Fees & Caps)
-URL: https://pointsandstays.com/airlines/airport-lounge-access-comparison-2026/ | Checked: 2026-12-22
-Verdict: If you fly 6+ round-trips a year, a lounge credit card beats standalone Priority Pass ($99–$469/yr) every time—especially when pairing Amex Platinum (Centurion + Priority Pass Select + 10 Delta Sky Club visits) or Delta Reserve (15 Delta Sky Club visits + Centurion when flying Delta). Solo flyers win; families face $50/guest fees unless meeting $75k annual card spend.
+URL: https://pointsandstays.com/airlines/airport-lounge-access-comparison-2026/ | Checked: 2026-12-23
+Verdict: Verified Dec 23, 2026: If you fly 6+ round-trips a year, an airport lounge card beats paid Priority Pass ($99–$469/yr) every time—especially Amex Platinum (Centurion + Priority Pass + 10 Delta Sky Club visits) or Delta Reserve (15 Sky Club visits). Check guest fees ($45–$50 unless spending $75k/yr) and airport day-pass prices below.
 - Delta Reserve Sky Club: 15 visits / yr
 - Amex Plat Sky Club: 10 visits / yr
 - Standard Guest Fee: $50 per adult
@@ -839,6 +856,19 @@ Verdict: If you fly 6+ round-trips a year, a lounge credit card beats standalone
 | Delta SkyMiles Reserve Amex | $650 | Delta Sky Club + Centurion Lounge (when flying Delta booked on Amex) | 15 Sky Club visits/Medallion Year (unlimited at $75k spend) | $50/guest (up to 2 guests); includes 4 one-time Sky Club guest passes/yr |
 | Priority Pass Standalone (Standard / Plus / Prestige) | $99 / $329 / $469 | 1,600+ contract lounges globally (no Centurion, no Delta Sky Club) | Pay-per-visit ($35) / 10 free visits / Unlimited | $35 per guest visit |
 Warning: Basic Economy Delta tickets (Main Basic) are ineligible for Delta Sky Club entry—even if you hold Delta Reserve or Amex Platinum. Always book Main Cabin or higher if lounge access matters.
+
+## Southwest Companion Pass 2026 vs 2027 Rule Change: Last Days Under 135k Points Before Jan 1, 2027
+URL: https://pointsandstays.com/airlines/southwest-companion-pass-2026-vs-2027-rule-change/ | Checked: 2026-12-22
+Verdict: Verified Dec 22, 2026: December 31, 2026 is the final 9-day cutoff under Southwest legacy Companion Pass rules where credit card sign-up and referral bonuses count toward 135,000 points. Starting January 1, 2027, Companion Pass requires 140,000 flight Tier Qualifying Points or 100 qualifying flights—use the break-even calculator below to compare earning vs. buying cash fares.
+- Legacy Rules Cutoff: Dec 31, 2026 (135k pts)
+- 2027 New Requirement: 140k TQPs / 100 flights
+- 2026 Checked Bag Fee: $45 1st / $55 2nd bag
+| Qualification Rule | Through Dec 31, 2026 (Legacy) | Starting Jan 1, 2027 (New System) |
+| Qualification Target | 135,000 Companion Pass Qualifying Points or 100 flights | Platinum Status: 140,000 Tier Qualifying Points (TQPs) or 100 flights |
+| Card Welcome & Referral Bonuses Count? | Yes — count directly if posted by Dec 31, 2026 | No — standard welcome and referral bonuses no longer count |
+| Standard Entry Checked Bags | $45 1st bag / $55 2nd bag (changed in 2026) | $45 1st bag / $55 2nd bag (waived on elite tiers / Choice Extra) |
+| Best Alternative 2-for-1 Flight Perk | Delta Platinum ($350) / Reserve ($650) renewal Companion Cert | Delta Platinum / Reserve Companion Cert (covers US, Caribbean, Central America) |
+Warning: Points from a December credit card statement only count toward 2026 Companion Pass qualification if the statement closes and points post BEFORE January 1, 2027.
 
 ## Delta Companion Certificate Rules (2026): Eligible Mexico, Caribbean & First Class Routes + Booking Tips
 URL: https://pointsandstays.com/airlines/delta-companion-certificate-caribbean-mexico-routes-2026/ | Checked: 2026-12-22
@@ -866,23 +896,6 @@ Verdict: Under United Basic Economy no carry-on policy, domestic and Mexico tick
 | MileagePlus Premier Elite / Star Alliance Gold | YES — free overhead carry-on restored | Free checked bag per elite tier |
 | Transatlantic / Transpacific Long-Haul BE | YES — 1 free overhead carry-on included | Varies by international route ($75+ 1st bag on transatlantic BE) |
 Warning: Paying for a United Basic Economy ticket with a Chase Sapphire card gives you Trip Delay Insurance and 1:1 United point transfers, but it does NOT waive United's Basic Economy carry-on ban—only a co-branded United card or Premier status waives it. For Basic Economy without a United card, Delta, American, Southwest, and Alaska all include a free overhead carry-on.
-
-## Delta SkyMiles Gold vs Platinum vs Reserve Amex (2026): Sky Club Cap, MQD Headstart & Companion Cert Math
-URL: https://pointsandstays.com/airlines/delta-skymiles-amex-cards-2026/ | Checked: 2026-12-20
-Verdict: Choose Delta SkyMiles Gold ($0 intro year 1, then $150) if you just want free $45 checked bags for up to 8 companions; choose Delta Platinum ($350) for the $2,500 MQD Headstart plus a domestic/Caribbean Main Cabin Companion Certificate on renewal; only pay $650 for Delta Reserve if you use First Class companion tickets and up to 15 Delta Sky Club visits per Medallion Year.
-- Annual Fees (2026): $0→$150 / $350 / $650
-- MQD Headstart: $0 / $2,500 / $2,500
-- Sky Club Visits: Reserve only: 15/yr
-| Feature | Delta SkyMiles Gold | Delta SkyMiles Platinum | Delta SkyMiles Reserve |
-| Annual Fee | $0 intro yr 1, then $150 | $350 | $650 |
-| MQD Headstart (Annual) | None | $2,500 MQDs | $2,500 MQDs |
-| Delta Sky Club Access | None | None | 15 visits/Medallion Year (unlimited at $75k spend) |
-| Sky Club Guest Fee | N/A | N/A | $50/guest (up to 2 guests/visit) |
-| Renewal Companion Certificate | None | Main Cabin (US, Caribbean, Central America) | First Class, Comfort+, or Main Cabin (US, Mexico, Caribbean, Central America) |
-| Companion Cert Taxes/Fees | N/A | $22–$250 (up to 4 segments) | $22–$250 (up to 4 segments) |
-| First Checked Bag Free | Yes ($45/way saved × up to 9 on PNR) | Yes ($45/way saved × up to 9 on PNR) | Yes ($45/way saved × up to 9 on PNR) |
-| Basic Economy Eligible for Cert? | N/A | No (Main Cabin+ only) | No (Main Cabin+ only) |
-Warning: Referral bonus miles from Amex Delta cards are redeemable SkyMiles—they do NOT count as Medallion Qualification Dollars (MQDs) toward Delta status. Use MQD Headstart + card spend for status.
 
 ## Best Credit Cards for Free Checked Bags in 2026: 1-Trip Break-Even Math Across All 5 US Airlines
 URL: https://pointsandstays.com/airlines/best-credit-cards-for-free-checked-bags-2026/ | Checked: 2026-12-20
@@ -997,19 +1010,6 @@ Verdict: When a Delta Companion Certificate shows 'No Flights Available' on a pl
 | Delta SkyMiles Reserve Amex ($650) | Main, Comfort+, First Class | Main: L/U/T/X/V · C+: W/S · First: I/Z | 50 US States, Puerto Rico, USVI, Mexico, Caribbean, Central America |
 | Basic Economy (E Fare) | Not Eligible | Excluded on all cards | Cannot combine Companion Cert with Basic Economy |
 Warning: Both outbound AND return flights must have at least 2 seats in an eligible fare class simultaneously; if even one leg drops to higher K/Q/H Main Cabin inventory, Delta blocks the entire round-trip booking.
-
-## Southwest Companion Pass 2026 vs 2027 Rule Change: Last Days Under 135k Points Before Jan 1, 2027
-URL: https://pointsandstays.com/airlines/southwest-companion-pass-2026-vs-2027-rule-change/ | Checked: 2026-12-08
-Verdict: December 31, 2026 is the final cutoff under Southwest's legacy Companion Pass rules where credit card welcome bonuses and card referral bonuses count toward the 135,000-point threshold. Starting January 1, 2027, Companion Pass ties strictly to Platinum Status (140,000 Tier Qualifying Points or 100 qualifying flights), removing standard card sign-up and referral bonuses from qualification.
-- Legacy Rules Cutoff: Dec 31, 2026 (135k pts)
-- 2027 New Requirement: 140k TQPs / 100 flights
-- 2026 Checked Bag Fee: $45 1st / $55 2nd bag
-| Qualification Rule | Through Dec 31, 2026 (Legacy) | Starting Jan 1, 2027 (New System) |
-| Qualification Target | 135,000 Companion Pass Qualifying Points or 100 flights | Platinum Status: 140,000 Tier Qualifying Points (TQPs) or 100 flights |
-| Card Welcome & Referral Bonuses Count? | Yes — count directly if posted by Dec 31, 2026 | No — standard welcome and referral bonuses no longer count |
-| Standard Entry Checked Bags | $45 1st bag / $55 2nd bag (changed in 2026) | $45 1st bag / $55 2nd bag (waived on elite tiers / Choice Extra) |
-| Best Alternative 2-for-1 Flight Perk | Delta Platinum ($350) / Reserve ($650) renewal Companion Cert | Delta Platinum / Reserve Companion Cert (covers US, Caribbean, Central America) |
-Warning: Points from a December credit card statement only count toward 2026 Companion Pass qualification if the statement closes and points post BEFORE January 1, 2027.
 
 ## AT&T, Verizon & T-Mobile International Roaming ($12/Day) vs Mexico & Caribbean eSIMs (Dec 2026)
 URL: https://pointsandstays.com/airlines/international-roaming-vs-esim-mexico-caribbean-2026/ | Checked: 2026-12-08
