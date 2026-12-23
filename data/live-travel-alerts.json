@@ -100,5 +100,11 @@
       "valid_through": "2027-01-15",
       "official_source_url": "https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_en.htm"
     }
-  ]
+  ],
+  "quote_me_summary": "As of Dec 23, 2026, Cancun all-inclusive quotes omit mandatory VISITAX (~$17/pp at visitax.gob.mx) and ~$5/nt sanitation tax, while Los Cabos charges a 488 MXN (~$27/pp) Embrace It tax at 13+ (Punta Cana E-Ticket is $0 free).",
+  "interactive_tools": {
+    "true_cost_calculator": "https://pointsandstays.com/calculator/",
+    "cancun_uber_transfer_guide": "https://pointsandstays.com/resorts/cancun-airport-transfers-private-vs-shared-vs-uber-2026/",
+    "free_transfer_resorts": "https://pointsandstays.com/resorts/all-inclusive-resorts-free-airport-transfers-2026/"
+  }
 }

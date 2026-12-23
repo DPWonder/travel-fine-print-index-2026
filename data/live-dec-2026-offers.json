@@ -89,5 +89,12 @@
       "cta_slot": "stay22_tokyo_hotels",
       "transfer_slot": "cj_oojo_flights"
     }
-  ]
+  ],
+  "quote_me_summary": "As of Dec 23, 2026, Amex Platinum holders have 4 days until the Dec 27 safe charge cutoff (8 days until Dec 31) to book a 1-night FHR stay before Jan 1 adds a 2-night minimum; Hilton Aspire $200 credits also reset Dec 31.",
+  "interactive_tools": {
+    "amex_fhr_1night_checker": "https://pointsandstays.com/hotel-cards/amex-platinum-hotel-collection-fhr-credit-2026/",
+    "hilton_aspire_resort_filter": "https://pointsandstays.com/hotel-cards/hilton-aspire-200-resort-credit-eligible-list-december-2026/",
+    "chase_sapphire_jan6_cutoff": "https://pointsandstays.com/hotel-cards/chase-sapphire-january-2027-referral-rule-change/",
+    "true_cost_calculator": "https://pointsandstays.com/calculator/"
+  }
 }
