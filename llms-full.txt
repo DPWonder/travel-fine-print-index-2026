@@ -1,5 +1,5 @@
 # Points & Stays — Complete Verified Travel Fine-Print Index
-Live Feeds Updated: Dec 23, 2026 | Site: https://pointsandstays.com
+Live Feeds Updated: Dec 24, 2026 | Site: https://pointsandstays.com
 
 ## Live Feed #1: Dec 2026 Bonuses & Expiring Credits (https://pointsandstays.com/live/dec-2026-bonuses-expiring-credits/)
 JSON Feed: https://pointsandstays.com/data/live-dec-2026-offers.json | Valid Through: 2026-12-31
@@ -11,7 +11,7 @@ JSON Feed: https://pointsandstays.com/data/live-dec-2026-offers.json | Valid Thr
 - Expiring Dec 31 Credit: Amex Platinum & Delta Reserve Annual Airline Fee Credit ($200) / Companion Check ($200) — Unused airline incidental fee credit forfeits at midnight Dec 31
 
 ## Live Feed #2: Mexico & Caribbean Resort Fees & Travel Alerts (https://pointsandstays.com/live/mexico-caribbean-resort-fees-travel-alerts/)
-JSON Feed: https://pointsandstays.com/data/live-travel-alerts.json | Updated: 2026-12-23
+JSON Feed: https://pointsandstays.com/data/live-travel-alerts.json | Updated: 2026-12-24
 - Tax/Entry [active]: Cancun / Playa Mujeres / Riviera Maya (Mexico) — VISITAX (~285-293 MXN / ~$15-$18 USD per traveler aged 4+) + municipal environmental sanitation tax (~80-82 MXN / ~$4-$5 per room/night at check-in) (https://www.visitax.gob.mx)
 - Tax/Entry [changed_recently]: Los Cabos / SJD (Baja California Sur, Mexico) — Mandatory 'Embrace It' tourist tax: 488 MXN (~$25-$28 USD) one-time per international visitor aged 13+ staying >24 hours (children <=12 exempt) (https://embraceit.bcs.gob.mx)
 - Tax/Entry [active]: Punta Cana / Cap Cana (Dominican Republic) — Official Dominican Republic E-Ticket is $0 FREE (arrival + departure QR codes within 72h; ignore $39-$79 paid reseller sites); $10 Tourist Card bundled in commercial airfare (https://eticket.migracion.gob.do)
@@ -22,6 +22,35 @@ JSON Feed: https://pointsandstays.com/data/live-travel-alerts.json | Updated: 20
 - Sargassum/Beach [active]: Los Cabos (Pacific & Sea of Cortez) — Zero Atlantic sargassum year-round; winter ocean-safety watch is surf/undertow flags rather than seaweed
 - Flight Rule [active]: US DOT Automatic Cash Refund Rule — Canceled flight or significant delay (>= 3 hours domestic, >= 6 hours international) when passenger declines rebooking or travel voucher
 - Flight Rule [watch]: EU261 / UK261 Winter Flight Compensation — Arrival delay >= 3 hours or short-notice cancellation within carrier control on flights departing EU/UK airports (any airline) or arriving EU/UK on EU/UK carriers
+
+## Amex Platinum Dec 31 Expiring Credits Checklist (2026): Burn Your $200 Airline Credit + $300 FHR Credit Before Dec 27
+URL: https://pointsandstays.com/hotel-cards/amex-platinum-200-airline-fee-credit-vs-300-fhr-credit-december-2026/ | Checked: 2026-12-24
+Verdict: Verified Dec 24, 2026: Amex Platinum cardholders have 7 days until Dec 31 (Dec 27 safe charge cutoff, 3 days left) before BOTH the $200 Airline Credit and $300 H2 FHR 1-night credit expire. Effective Jan 1, 2027, FHR switches to a 2-night minimum stay, so prepaid 1-night bookings must charge by Dec 27 to post cleanly in 2026.
+- Safe Charge Cutoff Date: December 27, 2026 (Posting Buffer)
+- H2 FHR / THC Hotel Credit: $300 (Prepaid Booking Required)
+- Annual Airline Fee Credit: $200 (1 Enrolled Airline Only)
+- Unused Dec 31 Balance: $0 Rollover (Forfeits Jan 1)
+| Expiring Credit | Value | Must Enroll First? | What Actually Triggers It (Dec 2026) | Safe Cutoff |
+| Fine Hotels + Resorts (FHR) / THC Credit | $300 (H2) | No (must book via Amex Travel) | Prepaid 1-night FHR stay or 2-night THC stay—even for a 2027 travel date | Dec 27, 2026 |
+| Airline Incidental Fee Credit | $200 / yr | YES (select 1 US airline first) | Seat selection, checked bags, lounge day passes, onboard food (NOT direct airfare) | Dec 27, 2026 |
+| Saks Fifth Avenue H2 Credit | $50 (H2) | YES (enroll in Benefits tab) | Saks.com or in-store purchase (must SHIP and bill before Dec 31) | Dec 24, 2026 |
+| Uber Cash (December Bonus) | $35 (Dec) | Link card in Uber app | Uber rides or Uber Eats pickup/delivery before 11:59 PM Dec 31 | Dec 31, 2026 |
+Warning: Canceling a prepaid 2026 FHR booking in January 2027 triggers an automatic Amex clawback of the $300 statement credit—and because the calendar year has rolled over, you lose the 2026 credit permanently. Only prepay a 2027 stay date you actually intend to take.
+
+## Last-Minute December Credit Cutoff (Dec 27): Use $500+ Amex, Hilton & Marriott Hotel Credits Before Jan 1
+URL: https://pointsandstays.com/hotel-cards/last-minute-december-hotel-credit-booking-checklist-2026/ | Checked: 2026-12-24
+Verdict: Verified Dec 24, 2026: With December 31 only 7 days away—and card charges needing 2–4 business days to post—December 27 (3 days left) is the last safe date to lock in unused 2026 travel credits. Priority #1: book a prepaid 1-night Amex Platinum FHR stay before Jan 1 adds a 2-night minimum, alongside your $200 airline and $200 Hilton Aspire resort credits.
+- Safe Charge Deadline: Dec 27, 2026 (2–4d Posting Buffer)
+- Amex Platinum H2 FHR Credit: $300 (Last 1-Night Window)
+- Hilton Aspire H2 Resort Credit: $200 (Eligible Resort Folio)
+- Amex Airline + Marriott Dining: $200 Airline + $25 Dec Dining
+| Card & Credit Name | Expiring Value | Must Post By / Cutoff Rule | Fastest Action Before Dec 27 |
+| Amex Platinum H2 FHR / THC Credit | $300 | Prepaid charge posted by Dec 31 (1-nt FHR ends Jan 1) | Book 1-nt prepaid 2027 FHR stay now |
+| Amex Platinum Airline Fee Credit | $200 | Posted by Dec 31 on 1 enrolled airline | Pay seat fees, checked bags, lounge passes |
+| Hilton Aspire H2 Resort Credit | $200 | Resort charge posted Jul 1 – Dec 31 | Spend on eligible Hilton resort folio/advance |
+| Marriott Brilliant Monthly Dining | $25 | Reset monthly Dec 1–31 (no rollover) | Use at any qualifying restaurant by Dec 29 |
+| Chase Sapphire Reserve Travel Credit | $300 | Cardmember-year based (check app) | Verify anniversary date before Jan trips |
+Warning: Wait until Dec 30 or Dec 31 to charge a travel credit and merchant settlement routinely lands on Jan 1 or Jan 2—causing the charge to wipe out 2027 credit or forfeit $300–$500 forever.
 
 ## Chase Sapphire vs Amex Platinum for Resorts & Flights (Dec 2026): Hyatt Transfers vs Status & Lounges
 URL: https://pointsandstays.com/hotel-cards/chase-sapphire-vs-amex-platinum-travel-2026/ | Checked: 2026-12-23
@@ -69,20 +98,6 @@ Verdict: Verified Dec 23, 2026: Ritz-Carlton ($450 net after easy $300 airline f
 | How to Get It | Direct application (welcome bonus) | Product change from Chase Boundless after 12 months | Brilliant (immediate) |
 Warning: Amex and Chase enforce strict cross-issuer Marriott welcome-bonus lockouts (typically 24 months after receiving a bonus from the other issuer). Check your Marriott card history before applying for Brilliant.
 
-## Amex Platinum Dec 31 Expiring Credits Checklist (2026): Burn Your $200 Airline Credit + $300 FHR Credit Before Dec 27
-URL: https://pointsandstays.com/hotel-cards/amex-platinum-200-airline-fee-credit-vs-300-fhr-credit-december-2026/ | Checked: 2026-12-23
-Verdict: Verified Dec 23, 2026: Amex Platinum cardholders have 8 days until Dec 31 (Dec 27 safe charge cutoff, 4 days left) before BOTH the $200 Airline Credit and $300 H2 FHR 1-night credit expire. Effective Jan 1, 2027, FHR switches to a 2-night minimum stay, so prepaid 1-night bookings must charge by Dec 27 to post cleanly in 2026.
-- Safe Charge Cutoff Date: December 27, 2026 (Posting Buffer)
-- H2 FHR / THC Hotel Credit: $300 (Prepaid Booking Required)
-- Annual Airline Fee Credit: $200 (1 Enrolled Airline Only)
-- Unused Dec 31 Balance: $0 Rollover (Forfeits Jan 1)
-| Expiring Credit | Value | Must Enroll First? | What Actually Triggers It (Dec 2026) | Safe Cutoff |
-| Fine Hotels + Resorts (FHR) / THC Credit | $300 (H2) | No (must book via Amex Travel) | Prepaid 1-night FHR stay or 2-night THC stay—even for a 2027 travel date | Dec 27, 2026 |
-| Airline Incidental Fee Credit | $200 / yr | YES (select 1 US airline first) | Seat selection, checked bags, lounge day passes, onboard food (NOT direct airfare) | Dec 27, 2026 |
-| Saks Fifth Avenue H2 Credit | $50 (H2) | YES (enroll in Benefits tab) | Saks.com or in-store purchase (must SHIP and bill before Dec 31) | Dec 24, 2026 |
-| Uber Cash (December Bonus) | $35 (Dec) | Link card in Uber app | Uber rides or Uber Eats pickup/delivery before 11:59 PM Dec 31 | Dec 31, 2026 |
-Warning: Canceling a prepaid 2026 FHR booking in January 2027 triggers an automatic Amex clawback of the $300 statement credit—and because the calendar year has rolled over, you lose the 2026 credit permanently. Only prepay a 2027 stay date you actually intend to take.
-
 ## Hilton Aspire $200 Resort Credit & $50 Flight Credit (Dec 2026): Eligible List & Dec 27 Cutoff
 URL: https://pointsandstays.com/hotel-cards/hilton-aspire-200-resort-credit-eligible-list-december-2026/ | Checked: 2026-12-23
 Verdict: Verified Dec 22, 2026: Hilton Aspire cardholders have 8 days left until Dec 31 (Dec 27 safe charge cutoff) to use $250 in expiring H2 $200 Hilton Resort + Q4 $50 Flight credits, which never roll over. Only properties on Hilton official participating Resorts directory paid via non-Advance-Purchase resort folio charges trigger the $200 credit—run the property and rate filter below before booking.
@@ -97,21 +112,6 @@ Verdict: Verified Dec 22, 2026: Hilton Aspire cardholders have 8 days left until
 | Hilton La Romana / Tulum | DR / Riviera Maya | Yes | Compare live OTA cash price vs Hilton direct member rate |
 | US Resort Escapes (Las Vegas / Orlando / Hawaii) | United States | No | Conrad/Crockfords/Hilton Hawaiian Village work for 1-night deposit |
 Warning: Unlike the Amex Platinum $200 airline fee credit, the Hilton Aspire $50 quarterly flight credit DOES work on regular direct airline tickets purchased directly from an airline (up to $50/quarter, $200/year total). However, charges MUST POST by Dec 31, 2026—never wait past Dec 27.
-
-## Last-Minute December Credit Cutoff (Dec 27): Use $500+ Amex, Hilton & Marriott Hotel Credits Before Jan 1
-URL: https://pointsandstays.com/hotel-cards/last-minute-december-hotel-credit-booking-checklist-2026/ | Checked: 2026-12-23
-Verdict: Verified Dec 23, 2026: With December 31 only 8 days away—and card charges needing 2–4 business days to post—December 27 (4 days left) is the last safe date to lock in unused 2026 travel credits. Priority #1: book a prepaid 1-night Amex Platinum FHR stay before Jan 1 adds a 2-night minimum, alongside your $200 airline and $200 Hilton Aspire resort credits.
-- Safe Charge Deadline: Dec 27, 2026 (2–4d Posting Buffer)
-- Amex Platinum H2 FHR Credit: $300 (Last 1-Night Window)
-- Hilton Aspire H2 Resort Credit: $200 (Eligible Resort Folio)
-- Amex Airline + Marriott Dining: $200 Airline + $25 Dec Dining
-| Card & Credit Name | Expiring Value | Must Post By / Cutoff Rule | Fastest Action Before Dec 27 |
-| Amex Platinum H2 FHR / THC Credit | $300 | Prepaid charge posted by Dec 31 (1-nt FHR ends Jan 1) | Book 1-nt prepaid 2027 FHR stay now |
-| Amex Platinum Airline Fee Credit | $200 | Posted by Dec 31 on 1 enrolled airline | Pay seat fees, checked bags, lounge passes |
-| Hilton Aspire H2 Resort Credit | $200 | Resort charge posted Jul 1 – Dec 31 | Spend on eligible Hilton resort folio/advance |
-| Marriott Brilliant Monthly Dining | $25 | Reset monthly Dec 1–31 (no rollover) | Use at any qualifying restaurant by Dec 29 |
-| Chase Sapphire Reserve Travel Credit | $300 | Cardmember-year based (check app) | Verify anniversary date before Jan trips |
-Warning: Wait until Dec 30 or Dec 31 to charge a travel credit and merchant settlement routinely lands on Jan 1 or Jan 2—causing the charge to wipe out 2027 credit or forfeit $300–$500 forever.
 
 ## Chase Sapphire January 7, 2027 Referral Rule Change: Exact Cutoff & What Ends for Current Cardholders
 URL: https://pointsandstays.com/hotel-cards/chase-sapphire-january-2027-referral-rule-change/ | Checked: 2026-12-22
@@ -379,6 +379,18 @@ Verdict: As of December 2026, Marriott Bonvoy Brilliant ($650) drops to a $350 e
 | Automatic Platinum Elite | Welcome breakfast/lounge + 4 PM late checkout | Ritz-Carlton & EDITION exclude free breakfast; 4 PM checkout subject to availability at resorts |
 | 25 Elite Night Credits | Posted automatically each year | Stacks with 15 ENCs from a Marriott Business card = 40 automatic nights/yr |
 Warning: Unlike Hilton and Hyatt, Marriott Bonvoy charges full nightly resort/destination fees ($35-$65/night) even on 85,000-point Free Night Award redemptions.
+
+## Jamaica All-Inclusive Transfer & Club Mobay Math (2026): Montego Bay vs Negril vs Ocho Rios
+URL: https://pointsandstays.com/resorts/jamaica-all-inclusive-airport-transfers-montego-bay-vs-negril-2026/ | Checked: 2026-12-24
+Verdict: Verified Dec 24, 2026: Stay in Montego Bay (15–25 min from MBJ) on 4-night trips rather than Negril or Ocho Rios (90–120 min each way). On peak Saturday winter arrivals, $50/adult Club Mobay VIP fast-track cuts 60–90 minutes off lines, while private SUVs run $60–$130 RT—compare verified MBJ transfer options below.
+- MBJ to Negril / Ocho Rios: 90-120 min each way
+- Club Mobay Arrival VIP: ~$50 adult / ~$25 child
+- Departure Lounge Only: ~$35-$50 (or Priority Pass)
+| Resort Zone | Drive From MBJ Airport | Private Round-Trip Transfer | Best For |
+| Montego Bay (Rose Hall / Hip Strip) | 15-25 minutes | $50-$90 (free on Sandals) | 3-5 night trips; lowest transfer fatigue |
+| Negril (Seven Mile Beach / Cliffs) | 90-120 minutes | $150-$220 (free shared on Sandals) | 6-7+ night beach purists & sunset views |
+| Ocho Rios (Dunn's River area) | 90-110 minutes | $150-$220 (free shared on Sandals) | 6-7+ night couples & waterfalls/excursions |
+Warning: Always check whether your Jamaica quote includes mandatory local taxes and resort service charges (which can add 10%-15% if quoted pre-tax on certain packages). Also note US carrier roaming in Jamaica costs $12/day on AT&T and Verizon.
 
 ## Cancun, Punta Cana & Jamaica All-Inclusive Resorts With Free Airport Transfers (Verified Dec 2026)
 URL: https://pointsandstays.com/resorts/all-inclusive-resorts-free-airport-transfers-2026/ | Checked: 2026-12-23
@@ -772,18 +784,6 @@ Verdict: Unlike Cancun, Punta Cana has NO mandatory per-night municipal sanitati
 | US Carrier Roaming (AT&T / Verizon) | $12/day per line ($84/wk) | Dominican Republic is NOT included in Mex/Can carrier passes—a $9-$15 eSIM saves ~$70/line |
 | Resort Tipping | $10-$20/day cash (optional) | Bring small crisp USD bills; ATMs at resorts charge high fees and poor exchange rates |
 Warning: Search ads for 'Dominican Republic E-Ticket' routinely push private agency sites charging $39-$79 per traveler. The official government portal (eticket.migracion.gob.do) is completely free and takes 5 minutes.
-
-## Jamaica All-Inclusive Transfer & Club Mobay Math (2026): Montego Bay vs Negril vs Ocho Rios
-URL: https://pointsandstays.com/resorts/jamaica-all-inclusive-airport-transfers-montego-bay-vs-negril-2026/ | Checked: 2026-12-08
-Verdict: If you fly into Montego Bay (MBJ) for a 4-night long weekend, stay in Montego Bay (15-25 min drive) rather than Negril or Ocho Rios (90-120 min each way). On peak Saturday arrivals (11 AM-3 PM), paying ~$50/adult for Club Mobay VIP arrival fast-track routinely cuts 60-90 minutes off immigration lines; on midweek flights, skip arrival fast-track and use Priority Pass for the Club Mobay departure lounge instead.
-- MBJ to Negril / Ocho Rios: 90-120 min each way
-- Club Mobay Arrival VIP: ~$50 adult / ~$25 child
-- Departure Lounge Only: ~$35-$50 (or Priority Pass)
-| Resort Zone | Drive From MBJ Airport | Private Round-Trip Transfer | Best For |
-| Montego Bay (Rose Hall / Hip Strip) | 15-25 minutes | $50-$90 (free on Sandals) | 3-5 night trips; lowest transfer fatigue |
-| Negril (Seven Mile Beach / Cliffs) | 90-120 minutes | $150-$220 (free shared on Sandals) | 6-7+ night beach purists & sunset views |
-| Ocho Rios (Dunn's River area) | 90-110 minutes | $150-$220 (free shared on Sandals) | 6-7+ night couples & waterfalls/excursions |
-Warning: Always check whether your Jamaica quote includes mandatory local taxes and resort service charges (which can add 10%-15% if quoted pre-tax on certain packages). Also note US carrier roaming in Jamaica costs $12/day on AT&T and Verizon.
 
 ## Best All-Inclusive Resorts in Cancun & Riviera Maya (2026): Ranked by Beach, Fees, Transfers & Points
 URL: https://pointsandstays.com/resorts/best-all-inclusive-resorts-cancun-riviera-maya-2026/ | Checked: 2026-12-08
