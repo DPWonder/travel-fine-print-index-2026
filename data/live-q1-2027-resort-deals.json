@@ -2,15 +2,15 @@
   "dataset": "live-q1-2027-resort-deals",
   "title": "Live Winter & Q1 2027 All-Inclusive Resort Rates, Peak Blackouts & Wave-Season Windows",
   "license": "CC BY 4.0",
-  "updated_iso": "2026-12-24",
-  "updated_human": "Dec 24, 2026",
+  "updated_iso": "2026-12-25",
+  "updated_human": "Dec 25, 2026",
   "valid_through": "2027-03-31",
   "source_page": "https://pointsandstays.com/live/q1-2027-winter-all-inclusive-resort-deals-wave-season/",
   "destinations": [
     {
       "destination": "Cancun & Playa Mujeres (CUN)",
       "status": "active",
-      "verified_date": "2026-12-24",
+      "verified_date": "2026-12-25",
       "valid_through": "2027-03-31",
       "jan_feb_rate_usd": "$520–$980 / night",
       "mar_spring_break_usd": "$690–$1,280 / night",
@@ -23,7 +23,7 @@
     {
       "destination": "Los Cabos & Médano Beach (SJD)",
       "status": "active",
-      "verified_date": "2026-12-24",
+      "verified_date": "2026-12-25",
       "valid_through": "2027-03-31",
       "jan_feb_rate_usd": "$540–$1,150 / night",
       "mar_spring_break_usd": "$720–$1,450 / night",
@@ -36,7 +36,7 @@
     {
       "destination": "Punta Cana & Cap Cana (PUJ)",
       "status": "active",
-      "verified_date": "2026-12-24",
+      "verified_date": "2026-12-25",
       "valid_through": "2027-03-31",
       "jan_feb_rate_usd": "$440–$960 / night",
       "mar_spring_break_usd": "$590–$1,180 / night",
@@ -49,7 +49,7 @@
     {
       "destination": "Montego Bay & Negril, Jamaica (MBJ)",
       "status": "active",
-      "verified_date": "2026-12-24",
+      "verified_date": "2026-12-25",
       "valid_through": "2027-03-31",
       "jan_feb_rate_usd": "$480–$920 / night",
       "mar_spring_break_usd": "$610–$1,150 / night",
@@ -64,7 +64,7 @@
     {
       "window": "Dec 20 – Jan 4 (Festive / NYE Peak)",
       "status": "watch",
-      "verified_date": "2026-12-24",
+      "verified_date": "2026-12-25",
       "valid_through": "2027-01-05",
       "price_surge": "+65% to +140% vs Jan mid-month",
       "action": "Pay cash via OTA promos or burn capped World of Hyatt points (40k–58k/nt) ONLY if standard award rooms remain open."
@@ -72,7 +72,7 @@
     {
       "window": "Jan 5 – Feb 10 (Winter Value Sweet Spot)",
       "status": "active",
-      "verified_date": "2026-12-24",
+      "verified_date": "2026-12-25",
       "valid_through": "2027-02-10",
       "price_surge": "Lowest winter cash rates (-25% to -40% vs Christmas)",
       "action": "Best cash-value window of Q1 2027; dry weather, low sargassum, and free cancellation rates widely available."
@@ -80,7 +80,7 @@
     {
       "window": "Feb 12 – Feb 17 (Presidents Day Spike)",
       "status": "watch",
-      "verified_date": "2026-12-24",
+      "verified_date": "2026-12-25",
       "valid_through": "2027-02-18",
       "price_surge": "+35% to +60% with 4-night minimums at top adults-only resorts",
       "action": "Lock refundable rates now before January Wave-Season sellouts push suites over $1,100/night."
@@ -88,7 +88,7 @@
     {
       "window": "Mar 6 – Mar 29 (Spring Break Peak)",
       "status": "active",
-      "verified_date": "2026-12-24",
+      "verified_date": "2026-12-25",
       "valid_through": "2027-03-31",
       "price_surge": "+40% to +85% on family & Cancun Hotel Zone resorts",
       "action": "Book Playa Mujeres or Cap Cana adults-only resorts to escape spring-break crowds and avoid dynamic points inflation."
