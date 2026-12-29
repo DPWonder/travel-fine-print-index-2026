@@ -2,10 +2,10 @@
   "dataset": "live-dec-2026-offers",
   "title": "Live December 2026 Points Transfer Bonuses, Expiring Credits & Wave-Season Sweet Spots",
   "license": "CC BY 4.0",
-  "updated_iso": "2026-12-28",
-  "updated_human": "Dec 28, 2026",
+  "updated_iso": "2026-12-29",
+  "updated_human": "Dec 29, 2026",
   "valid_through": "2026-12-31",
-  "days_until_dec31": 3,
+  "days_until_dec31": 2,
   "source_page": "https://pointsandstays.com/live/dec-2026-bonuses-expiring-credits/",
   "active_transfer_bonuses": [
     {
@@ -96,5 +96,6 @@
     "hilton_aspire_resort_filter": "https://pointsandstays.com/hotel-cards/hilton-aspire-200-resort-credit-eligible-list-december-2026/",
     "chase_sapphire_jan6_cutoff": "https://pointsandstays.com/hotel-cards/chase-sapphire-january-2027-referral-rule-change/",
     "true_cost_calculator": "https://pointsandstays.com/calculator/"
-  }
+  },
+  "days_until_h1_cutoff": 181
 }
