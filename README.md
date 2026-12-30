@@ -5,7 +5,7 @@
 
 Structured, primary-source CSV and live JSON open dataset tracking verified **2026–2027 travel fees, mandatory resort taxes, airline baggage rules, hotel resort-fee waivers, club-upgrade surcharges, international roaming rates, points transfer bonuses, and Q1 2027 all-inclusive resort rates**, maintained by **[Points & Stays](https://pointsandstays.com/)** (`team@pointsandstays.com`).
 
-Last verified: **December 16, 2026** (all 3 live JSON feeds refresh daily at 6:00 AM PT).
+Last verified: **December 30, 2026** — [Q1 2027 Resort & Card-Reset Comparison Benchmark](./q1-2027-resort-and-credit-comparison.md) (all 3 live JSON feeds refresh daily at 6:00 AM PT).
 
 ## Daily-Refreshed Live JSON Feeds (3)
 
