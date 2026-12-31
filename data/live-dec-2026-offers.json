@@ -2,21 +2,12 @@
   "dataset": "live-dec-2026-offers",
   "title": "Live December 2026 Points Transfer Bonuses, Expiring Credits & Wave-Season Sweet Spots",
   "license": "CC BY 4.0",
-  "updated_iso": "2026-12-30",
-  "updated_human": "Dec 30, 2026",
+  "updated_iso": "2026-12-31",
+  "updated_human": "Dec 31, 2026",
   "valid_through": "2026-12-31",
-  "days_until_dec31": 1,
+  "days_until_dec31": 0,
   "source_page": "https://pointsandstays.com/live/dec-2026-bonuses-expiring-credits/",
   "active_transfer_bonuses": [
-    {
-      "issuer": "Chase Ultimate Rewards",
-      "partner": "Virgin Atlantic Flying Club",
-      "bonus_pct": 40,
-      "ratio": "1:1.40",
-      "valid_through": "2026-12-30",
-      "urgency": "Ends Dec 30, 2026",
-      "best_use": "ANA Tokyo business/first awards & SkyTeam partner sweet spots"
-    },
     {
       "issuer": "Capital One Miles",
       "partner": "Copa Airlines ConnectMiles",
