@@ -1,55 +1,48 @@
 {
   "dataset": "live-dec-2026-offers",
-  "title": "Live December 2026 Points Transfer Bonuses, Expiring Credits & Wave-Season Sweet Spots",
+  "title": "Live 2027 Points Transfer Bonuses, Reset Card Credits & Q1 Sweet Spots",
   "license": "CC BY 4.0",
-  "updated_iso": "2026-12-31",
-  "updated_human": "Dec 31, 2026",
-  "valid_through": "2026-12-31",
+  "updated_iso": "2027-01-01",
+  "updated_human": "Jan 1, 2027",
+  "valid_through": "2027-06-30",
   "days_until_dec31": 0,
   "source_page": "https://pointsandstays.com/live/dec-2026-bonuses-expiring-credits/",
-  "active_transfer_bonuses": [
-    {
-      "issuer": "Capital One Miles",
-      "partner": "Copa Airlines ConnectMiles",
-      "bonus_pct": 30,
-      "ratio": "1:1.30",
-      "valid_through": "2026-12-31",
-      "urgency": "Ends Dec 31, 2026",
-      "best_use": "Caribbean & Latin America nonstop routes via Panama City (PTY)"
-    }
-  ],
+  "active_transfer_bonuses": [],
   "expiring_dec31_credits": [
     {
-      "card": "Amex Platinum",
-      "credit_name": "H2 Fine Hotels + Resorts (FHR) / THC Credit",
+      "card": "American Express Platinum",
+      "credit_name": "$300 H1 Fine Hotels + Resorts Credit (2027 Reset)",
       "amount_usd": 300,
-      "valid_through": "2026-12-31",
-      "rule_change_2027": "Final days (charge by Dec 27) for 1-night FHR stays; Jan 1, 2027 switches FHR to 2-night minimum",
-      "action_deadline": "Book prepaid 'Pay Now' by Dec 27, 2026 (charge date counts, not check-in date)"
+      "action_deadline": "Book 2+ consecutive prepaid nights Jan 1 – Jun 30, 2027",
+      "rule_change_2027": "NEW JAN 1 RULE ACTIVE: 2-night minimum stay now required on FHR (same as Hotel Collection)."
     },
     {
-      "card": "Hilton Honors Aspire",
-      "credit_name": "H2 Hilton Resort Credit + Q4 Airline Flight Credit",
-      "amount_usd": 250,
-      "valid_through": "2026-12-31",
-      "rule_change_2027": "$200 Jul-Dec resort charge + $50 Oct-Dec direct airline purchase reset Jan 1",
-      "action_deadline": "Pay direct resort deposit/folio & airline ticket by Dec 27, 2026"
-    },
-    {
-      "card": "Marriott Bonvoy Brilliant",
-      "credit_name": "December Monthly Dining Credit",
-      "amount_usd": 25,
-      "valid_through": "2026-12-31",
-      "rule_change_2027": "Strictly $25/calendar month worldwide; zero rollover",
-      "action_deadline": "Charge standalone restaurant by Dec 27, 2026 (avoid hotel room folios)"
-    },
-    {
-      "card": "Amex Platinum & Delta Reserve",
-      "credit_name": "Annual Airline Fee Credit ($200) / Companion Check",
+      "card": "American Express Platinum",
+      "credit_name": "$200 Annual Airline Fee Credit (2027 Reset)",
       "amount_usd": 200,
-      "valid_through": "2026-12-31",
-      "rule_change_2027": "Unused airline incidental fee credit forfeits at midnight Dec 31",
-      "action_deadline": "Trigger qualifying seat/bag/lounge fee by Dec 27, 2026"
+      "action_deadline": "Confirm or change your 1 qualifying US airline by Jan 31, 2027",
+      "rule_change_2027": "Covers seat fees, bags & lounge day passes on 1 selected carrier; excludes gift cards & airfare."
+    },
+    {
+      "card": "Hilton Honors Aspire (Amex)",
+      "credit_name": "$200 H1 Hilton Resort Credit + $50 Q1 Flight",
+      "amount_usd": 250,
+      "action_deadline": "Use $50 Q1 flight credit by Mar 31 + $200 H1 resort credit by Jun 30, 2027",
+      "rule_change_2027": "Must pay at an Official Hilton Resort front desk; avoid prepaid Advance Purchase corporate billing."
+    },
+    {
+      "card": "Marriott Bonvoy Brilliant (Amex)",
+      "credit_name": "$25/Month Worldwide Dining Credit (Jan 2027)",
+      "amount_usd": 25,
+      "action_deadline": "Spend $25+ at restaurants worldwide by Jan 31, 2027 (zero rollover)",
+      "rule_change_2027": "Strictly capped at $25 per calendar month ($300/yr total)."
+    },
+    {
+      "card": "Chase Sapphire Preferred & Reserve",
+      "credit_name": "Sapphire Referral Rule Lock (Effective Jan 7, 2027)",
+      "amount_usd": 0,
+      "action_deadline": "FINAL WINDOW: Submit existing-holder Chase Sapphire referrals on or before Jan 6, 2027",
+      "rule_change_2027": "Starting Jan 7, 2027, only brand-new Sapphire applicants qualify for referral bonuses."
     }
   ],
   "weekly_sweet_spots": [
@@ -73,20 +66,20 @@
     },
     {
       "destination": "Tokyo (Q1 2027 Cherry Blossom / Winter Window)",
-      "property_or_route": "Chase -> Virgin Atlantic 40% Bonus (Ends Dec 30) + Park Hyatt / Conrad Tokyo",
+      "property_or_route": "Park Hyatt / Conrad Tokyo (Q1 Cherry Blossom & Winter Award Space)",
       "cash_range_usd": "$650-$1,250/night + $1,100-$4,500 flights",
       "points_range": "35,000-45,000 Hyatt pts or 95,000 Hilton pts + ANA award space via Virgin Atlantic",
-      "arrival_trap": "Compare cash rebooking & backup fares on Oojo before locking irreversible point transfers",
+      "arrival_trap": "Compare cash rebooking & backup fares on Kiwi.com before locking irreversible point transfers",
       "cta_slot": "stay22_tokyo_hotels",
-      "transfer_slot": "cj_oojo_flights"
+      "transfer_slot": "tp_kiwi_flights"
     }
   ],
-  "quote_me_summary": "As of Dec 23, 2026, Amex Platinum holders have 4 days until the Dec 27 safe charge cutoff (8 days until Dec 31) to book a 1-night FHR stay before Jan 1 adds a 2-night minimum; Hilton Aspire $200 credits also reset Dec 31.",
+  "quote_me_summary": "As of Jan 1, 2027, 2027 H1 credits are active: Amex Platinum's $300 H1 FHR credit now requires a 2-night minimum stay, Hilton Aspire's $200 H1 resort credit requires pay-at-property billing, and Chase Sapphire existing-holder referrals end Jan 7.",
   "interactive_tools": {
     "amex_fhr_1night_checker": "https://pointsandstays.com/hotel-cards/amex-platinum-hotel-collection-fhr-credit-2026/",
     "hilton_aspire_resort_filter": "https://pointsandstays.com/hotel-cards/hilton-aspire-200-resort-credit-eligible-list-december-2026/",
     "chase_sapphire_jan6_cutoff": "https://pointsandstays.com/hotel-cards/chase-sapphire-january-2027-referral-rule-change/",
     "true_cost_calculator": "https://pointsandstays.com/calculator/"
   },
-  "days_until_h1_cutoff": 181
+  "days_until_h1_cutoff": 180
 }
