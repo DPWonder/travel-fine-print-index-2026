@@ -5,12 +5,12 @@
 
 Structured, primary-source CSV and live JSON open dataset tracking verified **2026–2027 travel fees, mandatory resort taxes, airline baggage rules, hotel resort-fee waivers, club-upgrade surcharges, international roaming rates, points transfer bonuses, and Q1 2027 all-inclusive resort rates**, maintained by **[Points & Stays](https://pointsandstays.com/)** (`team@pointsandstays.com`).
 
-Last verified: **December 30, 2026** — [Q1 2027 Resort & Card-Reset Comparison Benchmark](./q1-2027-resort-and-credit-comparison.md) (all 3 live JSON feeds refresh daily at 6:00 AM PT).
+Last verified: **January 1, 2027** — [Q1 2027 Resort & Card-Reset Comparison Benchmark](./q1-2027-resort-and-credit-comparison.md) (all 3 live JSON feeds refresh daily at 6:00 AM PT).
 
 ## Daily-Refreshed Live JSON Feeds (3)
 
-1. `data/live-dec-2026-offers.json` — Live Dec 2026 credit card points transfer bonuses (Chase Ultimate Rewards, Amex Membership Rewards, Capital One Miles), Dec 31 expiring travel credits countdown, and Q1 Wave cash-vs-points sweet spots ([live tracker](https://pointsandstays.com/live/dec-2026-bonuses-expiring-credits/)).
-2. `data/live-travel-alerts.json` — Live Dec 2026 – Q1 2027 Mexico & Caribbean mandatory tourist taxes (Cancun VISITAX + municipal sanitation fee, Los Cabos `488 MXN` Embrace It tax, Punta Cana `$0` official E-Ticket, Jamaica Club Mobay), winter sargassum outlook, and holiday US DOT automatic cash refund rules ([live tracker](https://pointsandstays.com/live/mexico-caribbean-resort-fees-travel-alerts/)).
+1. `data/live-dec-2026-offers.json` — Live 2027 H1 credit card resets ($300 Amex Platinum FHR 2-night minimum, $200 Hilton Aspire H1 resort credit, $25/mo Marriott Brilliant dining, Chase Jan 7 Sapphire referral cutoff), active transfer bonuses, and Q1 Wave cash-vs-points sweet spots ([live tracker](https://pointsandstays.com/live/dec-2026-bonuses-expiring-credits/)).
+2. `data/live-travel-alerts.json` — Live Q1 2027 Mexico & Caribbean mandatory tourist taxes (Cancun VISITAX + municipal sanitation fee, Los Cabos `488 MXN` Embrace It tax, Punta Cana `$0` official E-Ticket, Jamaica Club Mobay), winter sargassum outlook, and US DOT automatic cash refund rules ([live tracker](https://pointsandstays.com/live/mexico-caribbean-resort-fees-travel-alerts/)).
 3. `data/live-q1-2027-resort-deals.json` — Live Winter & Q1 2027 Mexico and Caribbean all-inclusive resort rate ranges (Jan–Feb vs March Spring Break), cheapest booking windows, peak blackout surges, and excluded tourist taxes across Cancun, Los Cabos, Punta Cana, and Jamaica ([live tracker](https://pointsandstays.com/live/q1-2027-winter-all-inclusive-resort-deals-wave-season/)).
 
 ## Verified Reference CSV Datasets (5)
