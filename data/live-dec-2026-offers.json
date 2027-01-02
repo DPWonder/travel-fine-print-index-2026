@@ -2,8 +2,8 @@
   "dataset": "live-dec-2026-offers",
   "title": "Live 2027 Points Transfer Bonuses, Reset Card Credits & Q1 Sweet Spots",
   "license": "CC BY 4.0",
-  "updated_iso": "2027-01-01",
-  "updated_human": "Jan 1, 2027",
+  "updated_iso": "2027-01-02",
+  "updated_human": "Jan 2, 2027",
   "valid_through": "2027-06-30",
   "days_until_dec31": 0,
   "source_page": "https://pointsandstays.com/live/dec-2026-bonuses-expiring-credits/",
@@ -74,12 +74,12 @@
       "transfer_slot": "tp_kiwi_flights"
     }
   ],
-  "quote_me_summary": "As of Jan 1, 2027, 2027 H1 credits are active: Amex Platinum's $300 H1 FHR credit now requires a 2-night minimum stay, Hilton Aspire's $200 H1 resort credit requires pay-at-property billing, and Chase Sapphire existing-holder referrals end Jan 7.",
+  "quote_me_summary": "As of Jan 2, 2027, 2027 H1 credits are active: Amex Platinum's $300 H1 FHR credit now requires a 2-night minimum stay, Hilton Aspire's $200 H1 resort credit requires pay-at-property billing, and Chase Sapphire existing-holder referrals end Jan 7.",
   "interactive_tools": {
     "amex_fhr_1night_checker": "https://pointsandstays.com/hotel-cards/amex-platinum-hotel-collection-fhr-credit-2026/",
     "hilton_aspire_resort_filter": "https://pointsandstays.com/hotel-cards/hilton-aspire-200-resort-credit-eligible-list-december-2026/",
     "chase_sapphire_jan6_cutoff": "https://pointsandstays.com/hotel-cards/chase-sapphire-january-2027-referral-rule-change/",
     "true_cost_calculator": "https://pointsandstays.com/calculator/"
   },
-  "days_until_h1_cutoff": 180
+  "days_until_h1_cutoff": 179
 }
